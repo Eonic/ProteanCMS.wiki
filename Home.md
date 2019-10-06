@@ -1,3 +1,3 @@
-Welcome to the EonicWeb5 wiki!
+Welcome to the ProteanCMS wiki!
 
-For more details go to [http://www.eonicweb.net/](http://www.eonicweb.net/)
+For more details go to [http://www.proteancms.com/](http://www.proteancms.com/)
