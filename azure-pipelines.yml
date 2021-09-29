@@ -1,6 +1,9 @@
 # Starter pipeline
 - task: gitmirror@0
   inputs:
+    GitRepoUrl: 'https://github.com/Eonic/ProteanCMS.wiki.git'
+- task: gitmirror@0
+  inputs:
     GitRepoUrl: 'https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS.wiki.git'
 # Start with a minimal pipeline that you can customize to build and deploy your code.
 # Add steps that build, run tests, deploy, and more:
