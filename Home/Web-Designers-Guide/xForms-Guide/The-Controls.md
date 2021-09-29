@@ -1,10 +1,30 @@
 ## <group>
-A group is a handy way of separating your xform in to sections so that they have headings, and overall by using them they improved the layout of forms, it also maybe a good idea to add a class “name” that will helps you remember and find sections with the form more easily.   
+A group is a handy way of separating your xform in to sections so that they have headings, and overall by using them they improved the layout of forms, class attributes get passed through and can be used for CSS styling and layout see the bootstrap classes included in this example.
+
+```
+<group class="row">
+    <label>Edit News Article</label>
+    <group class="col-md-4">
+	<group>
+           <label>Settings</label>
+	    ...
+        </group>
+    </group>
+    <group class="col-md-8">
+ 	<group>
+           <label>Content</label>
+		...
+        </group>
+    </group>
+</group>
+```
+Groups can have labels and the <label> tag is rendered as a group title
+
 
 ## `<input>`
-Inputs elements are the simplest way to get a text box to entre data in a form.
+Inputs elements provide a range of input styles
 
-Entre bind and give class to give the input control more functionality.
+
 
  
 
