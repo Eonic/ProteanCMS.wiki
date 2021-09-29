@@ -8,6 +8,9 @@ Providers may also come with corresponding XSLT files both frontend and for the 
 
 There are currently 4 functionalities that can be integrated using the Provider Model.
 
+## Membership
+The ability to syncronise the logon details with a 3rd party authentication provider.
+
 ## Messaging
 The ability to send emails built in Protean CMS and have users subscribe and unsubscribe as they register on the website. 
 
