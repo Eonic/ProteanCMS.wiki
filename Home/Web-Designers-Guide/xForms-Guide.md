@@ -29,4 +29,4 @@ These forms are then rendered using XSLT into an HTML  form. The returned result
 
 The basic templates for rendering forms are found in
 
-/ewcommon/xsl/xforms/
+/ewcommon/xsl/xforms/xForms-bs-mininal.xsl
