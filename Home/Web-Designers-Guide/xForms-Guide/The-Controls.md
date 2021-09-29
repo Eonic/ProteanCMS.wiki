@@ -1,4 +1,4 @@
-## <group>
+# <group>
 A group is a handy way of separating your xform in to sections so that they have headings, and overall by using them they improved the layout of forms, class attributes get passed through and can be used for CSS styling and layout see the bootstrap classes included in this example.
 
 ```
@@ -21,63 +21,38 @@ A group is a handy way of separating your xform in to sections so that they have
 Groups can have labels and the <label> tag is rendered as a group title
 
 
-## `<input>`
-Inputs elements provide a range of input styles
+# Simple text Input
 
+```
+<input bind="cContentHeadline" class="required long">
+     <label>Headline</label>
+</input>
+```
 
+# Hidden Input
 
  
-
-
-”Label Name”
-
- 
-
-Input:Hidden
+```
+<input bind="nContentKey" class="hidden"/>
+```
 
 IF you required a input to be hidden just give the class = hidden and the control with not display to screen
-
  
-
-”Label Name”
-
-  
-
-Input:Display
-
- 
-
-Input:Calendar
-
+# Date Input with Calendar Selector
 This allows a user to input the date by using a pop up screen when clicked in the input area, Note by adding the class=”calendar” it turns the input from a plain text box to a calendar picker.
 
-Two options:
-
- 
-
- 
-
-
-date calendar
-
- 
-
-Add image calendar
-
- 
-
+```
+<input bind="dExpireDate" class="calendar short">
+	<label>Expire Date</label>
+</input>
+```
 This is a variation that helps the user pick a Date of Birth, Note class="DOBcalendar"
 
  
+Date Of Birth Picker
 
+DOBcalendar
 
-        Date Of Birth Picker
-
- 
-
-Add image DOBcalendar
-
- 
 
 Input:ColorPicker
 
