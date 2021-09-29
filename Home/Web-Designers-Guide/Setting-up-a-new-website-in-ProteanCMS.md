@@ -1,11 +1,13 @@
 **IIS**
 Move the ewcommon directory into your C:\inetpub folder.
 
-Create your site in IIS at the following location: C:\inetpub\websites\clientsite.co.uk\wwwroot.
+Create your site in IIS at the following location: 
 
+yourdrive:\HostingSpaces\ClientSites\ClientName-gitrepo-\wwwroot.
 
+![1_add_web_site.gif](/.attachments/1_add_web_site-57ffd0f2-6c0b-4681-9095-62d0ba040ec5.gif)
 
-Map the ewcommon directory: IIS Manager for your site - View Applications - Add Applications - Alias: ewcommon - Physical path: C:\inetpub\ewcommon - OK.
+Map the ewcommon directory: IIS Manager for your site - View Applications - Add Applications - Alias: ewcommon - Physical path: yourdrive:\HostingSpaces\ewcommon - OK.
 
 
 
