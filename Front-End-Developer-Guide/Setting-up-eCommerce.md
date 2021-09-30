@@ -28,13 +28,7 @@ Payment Providers
 PayPalExpress
 Pay On Account (Test Purposes) 
 
-Stripe - Copy from another project (like ValetPro)
-Installed Modules within XSL Copy Stripe.XSL
-XSL Installed Modules on New Project - Add 
-Installedmodules.xsl add <xsl:import href="InstalledModules/Stripe.xsl"/>
-Protean.payment.config
-Copy provider name "Stripe"
-Put in new Project
+See [Stripe]() and [Judopay]() for how to setup providers
 
 ## Step 3. Setup a shipping option.
 
