@@ -40,3 +40,8 @@ as so....
     </paymentProviders>
   </protean>
 ```
+
+Goto protean admin > Ecommerce > Settings > PaymentProviders
+
+Add Judopay and complete the settings.
+
