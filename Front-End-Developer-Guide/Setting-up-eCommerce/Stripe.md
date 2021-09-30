@@ -18,6 +18,8 @@ Add
 
 as so....
 
+
+```
 <protean>
     <web configSource="protean.web.config"/>
     <cart configSource="protean.cart.config"/>
@@ -31,6 +33,10 @@ as so....
       </providers>
     </paymentProviders>
   </protean>
+```
+
+
+
 Goto protean admin > Ecommerce > Settings > PaymentProviders
 
 Add Stripe and complete the settings.
