@@ -1,5 +1,4 @@
 **IIS**
-Move the ewcommon directory into your C:\inetpub folder.
 
 Create your site in IIS at the following location: 
 
