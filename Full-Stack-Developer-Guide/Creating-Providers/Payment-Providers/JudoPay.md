@@ -20,9 +20,6 @@ Add
 <add name="JudoPay" type="Protean.Providers.Payment.JudoPay, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" /> 
 
 ```
-
-
-
 as so.... 
  
 ```
