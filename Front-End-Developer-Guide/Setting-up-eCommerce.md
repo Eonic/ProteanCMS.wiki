@@ -28,7 +28,7 @@ Payment Providers
 PayPalExpress
 Pay On Account (Test Purposes) 
 
-See [Stripe]() and [Judopay]() for how to setup providers
+See [Stripe](/Front-End-Developer-Guide/Setting-up-eCommerce/Stripe) and [JudoPay](/Front-End-Developer-Guide/Setting-up-eCommerce/Judopay) for how to setup providers
 
 ## Step 3. Setup a shipping option.
 
