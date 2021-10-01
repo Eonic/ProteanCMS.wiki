@@ -1,4 +1,4 @@
-# Replace String    
+# replace-string    
 ```
 <xsl:call-template name="replace-string">
    <xsl:with-param name="replace">-</xsl:with-param>
