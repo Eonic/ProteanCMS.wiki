@@ -10,6 +10,8 @@ This can either be done with the ProteanCMS Scheduler service, or called with Wi
 
 We plan to Deprecate the ProteanCMS Scheduler and move to Powershell and windows scheduler so for now we manually are setting up SOAP calls in Powershell Scripts.
 
+Note: if the site is using cloudflare it is important to setup a direct path using http. This can be locked down by IP so is only accessible from the server itself of developers IP's
+
 The following is an example.
 
 
