@@ -35,11 +35,11 @@ cXSLPath - is an XSLT file that converts the items in the XML into items to impo
 
 nPageId - the default page id the content items are to be placed on
 
-nSave Mode - 
+nSaveMode - 0 - Remove Old - 1 - Archive Old - 2 - Manual Remove
 
 cItemNodeName - the nodename of the Entity incoming xml feed, this is used to stream the incoming feed in chuncks and process them asynconously improving performance.
 
 
 You can import any type of Protean entity but are usually Content Items and more specifically products.
 
-However feeds can be used for database queries and imports from legacy websites using an approreate handler to extract any data to XML.
+However feeds can be used for database queries and imports from legacy websites using an appropriate handler to extract any data to XML.
