@@ -43,3 +43,31 @@ cItemNodeName - the nodename of the Entity incoming xml feed, this is used to st
 You can import any type of Protean entity but are usually Content Items and more specifically products.
 
 However feeds can be used for database queries and imports from legacy websites using an appropriate handler to extract any data to XML.
+
+# FEED XSLT GUIDE
+
+Once a feed is transformed the feed XML can contain settings to define how the feed is processed.
+
+ 
+```
+<Instances>
+      <DeleteNonEntries enabled="false">
+        <cDefiningField>cContentForiegnRef</cDefiningField>
+      </DeleteNonEntries>
+      <SkipExisting enabled="false"/>
+      <NoLocations enabled="false"/>
+      <ResetLocations enabled="false"/>   
+      <xsl:for-each select="Product">
+        <instance update="relocate">
+           <tblContent>
+              ...
+           </tblContent>
+           <Locations/>
+           <Relations/>
+        </instance>
+      </xsl:for-each>
+</Instances>
+```
+## Instance Extras
+
+Please see the dll for details ProcessInstanceExtras
