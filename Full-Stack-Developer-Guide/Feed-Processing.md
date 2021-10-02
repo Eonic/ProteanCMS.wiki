@@ -29,8 +29,17 @@ $Body = '<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelo
 Invoke-WebRequest  -Uri http://services.elitemodelsonline.co.uk/ewcommon/services.asmx -Headers (@{SOAPAction='http://www.eonic.co.uk/ewcommon/Services/Feed'}) -Method Post -Body $Body -ContentType text/xml
 ```
 
-cURL is the URL of the XML feed we are loading
+cURL - is the URL of the XML feed we are loading
 
-cXSLPath is an XSLT file that converts the items in the XML into items to import into Protean. These may be any type of Protean entity but are usually Content Items and more specifically products.
+cXSLPath - is an XSLT file that converts the items in the XML into items to import into Protean. 
+
+nPageId - the default page id the content items are to be placed on
+
+nSave Mode - 
+
+cItemNodeName - the nodename of the Entity incoming xml feed, this is used to stream the incoming feed in chuncks and process them asynconously improving performance.
+
+
+You can import any type of Protean entity but are usually Content Items and more specifically products.
 
 However feeds can be used for database queries and imports from legacy websites using an approreate handler to extract any data to XML.
