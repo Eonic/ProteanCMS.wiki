@@ -16,7 +16,7 @@ Add Existing Project:
  
 Add any Providers found in e.g.
 
-D:\HostingSpaces\ProteanCMS Addons\Providers\Messaging\CampaignMonitor
+- D:\HostingSpaces\ProteanCMS Addons\Providers\Messaging\CampaignMonitor
 
 Add References to the website
 
