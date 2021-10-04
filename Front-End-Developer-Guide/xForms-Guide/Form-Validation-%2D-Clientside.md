@@ -29,7 +29,6 @@ Add class="validate-clientside" to the submission line
 <submission method="post" action="/" id="RequestQuote" event="return form_check(this);"  class="validate-clientside"/>
 ```
 Then it’s a case of add the correct data-fv  attribute to the input line:
- 
 
 ```
 <input bind="Email" class="required" 
