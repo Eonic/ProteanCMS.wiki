@@ -1,3 +1,8 @@
+First install the Wix installer addon for visual studio
+
+https://wixtoolset.org/
+
+
 Ensure that the development team are happy with the latest committed build, 
 and have tested all new features locally.
 
