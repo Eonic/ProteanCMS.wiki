@@ -11,7 +11,7 @@ Add Existing Project:
 D:\HostingSpaces\ProteanCMS\Assemblies\Protean.Tools
 D:\HostingSpaces\ProteanCMS\Assemblies\Protean.Tools.Csharp
 D:\HostingSpaces\ProteanCMS\Assemblies\ProteanCMS
-
+ 
 Add any Providers found in e.g.
 
 D:\HostingSpaces\ProteanCMS Addons\Providers\Messaging\CampaignMonitor
