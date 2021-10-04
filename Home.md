@@ -1,6 +1,6 @@
 Welcome to the ProteanCMS wiki!
 
-[[_TOC_]]
+[Front End Developer Guide](/Front-End-Developer-Guide)
 
 
 This is work in progress at the moment
