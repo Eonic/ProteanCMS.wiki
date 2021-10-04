@@ -6,7 +6,7 @@ https://wixtoolset.org/
 Ensure that the development team are happy with the latest committed build, 
 and have tested all new features locally.
 
-Open the ProteanCMSInstaller project in visual studio.
+Open the ProteanCMS/ProteanCMSInstaller.sln solution in visual studio.
 
 Make sure you have got the latest PULL from GIT
 
