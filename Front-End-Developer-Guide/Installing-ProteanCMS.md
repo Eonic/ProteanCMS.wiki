@@ -204,3 +204,39 @@ RECONFIGURE
 GO
 ```
 Also you must enable Filestream options using the SQL Server Configuration Manager
+
+**Step 7 - Additional DLLs**
+
+You then need to manually copy the Tidy.x64.dll and Tidy.x86.dll 
+
+from ProteanCMS\Assemblies\NonNuget
+
+into the following GAC folder.
+
+C:\Windows\Microsoft.NET\assembly\GAC_MSIL\TidyHTML5Managed\v4.0_1.1.5.0__0e5e11efc3341916
+
+
+### To enable .Less
+
+Install Visual c++ redistributable
+
+Download Visual Studio 2019 for Windows & Mac (microsoft.com)
+
+You need to manually copy files in
+
+ProteanCMS\Assemblies\Copy To ClearScript in GAC
+
+To 
+
+C:\Windows\Microsoft.NET\assembly\GAC_MSIL\ClearScript\v4.0_5.5.6.0__935d0c957da47c73
+
+![jsengine.png](/.attachments/jsengine-8f40802a-c649-44ab-b15c-ff48d12b2297.png)
+
+To enable .Less
+
+Add the following handler mapping for *.less
+
+BundleTransformer.Less.HttpHandlers.LessAssetHandler, BundleTransformer.Less, Version=1.9.215.0, Culture=neutral, PublicKeyToken=973c344c93aac60d
+
+
+![lessetup.png](/.attachments/lessetup-a04b9a4d-6b28-44ea-a671-e39c9bcbba32.png)
