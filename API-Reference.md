@@ -7,3 +7,4 @@ C# / VB.Net / Jquery /  Visual Studio / MSSQL (basic install & DB transfer etc.)
 ## Expectations
 
 - To be able to build/modify api for cart processing.
+- To be able to build/modify custom functioanlity
