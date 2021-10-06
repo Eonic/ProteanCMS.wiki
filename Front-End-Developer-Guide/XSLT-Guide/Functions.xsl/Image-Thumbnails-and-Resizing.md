@@ -18,20 +18,20 @@ This is in the bespoke products.xsl which sets bespoke image sizes required for 
   
 ```
 <xsl:template match="Content[@type='Product']" mode="getThWidth">100</xsl:template>
-  <xsl:template match="Content[@type='Product']" mode="getThHeight">100</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThHeight">100</xsl:template>
 
-  <xsl:template match="Content[@type='Product']" mode="getThWidth-xxs">325</xsl:template>
-  <xsl:template match="Content[@type='Product']" mode="getThHeight-xxs">325</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThWidth-xxs">325</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThHeight-xxs">325</xsl:template>
 
-  <xsl:template match="Content[@type='Product']" mode="getThWidth-xs">325</xsl:template>
-  <xsl:template match="Content[@type='Product']" mode="getThHeight-xs">325</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThWidth-xs">325</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThHeight-xs">325</xsl:template>
 
-  <xsl:template match="Content[@type='Product']" mode="getThWidth-sm">315</xsl:template>
-  <xsl:template match="Content[@type='Product']" mode="getThHeight-sm">315</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThWidth-sm">315</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThHeight-sm">315</xsl:template>
 
-  <xsl:template match="Content[@type='Product']" mode="getThWidth-md">293</xsl:template>
-  <xsl:template match="Content[@type='Product']" mode="getThHeight-md">293</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThWidth-md">293</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThHeight-md">293</xsl:template>
 
-  <xsl:template match="Content[@type='Product']" mode="getThWidth-lg">260</xsl:template>
-  <xsl:template match="Content[@type='Product']" mode="getThHeight-lg">260</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThWidth-lg">260</xsl:template>
+<xsl:template match="Content[@type='Product']" mode="getThHeight-lg">260</xsl:template>
 ```
