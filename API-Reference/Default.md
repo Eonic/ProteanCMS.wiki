@@ -1,0 +1,1 @@
+JSONActions.ValidateAPICall(myWeb,GroupName)
