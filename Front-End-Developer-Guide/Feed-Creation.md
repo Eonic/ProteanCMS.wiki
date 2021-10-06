@@ -15,6 +15,8 @@ Those files can be copied locally to overide them
 
 XSLT filenames are determined by ????? Yogita to complete...
 
+?contentType=product&xsl=slifeed
+
 
 
 The content items are returned for the website in the standard XML that ProteanCMS uses, then the XSLT file converts them into the format required for the service consuming the feed.
