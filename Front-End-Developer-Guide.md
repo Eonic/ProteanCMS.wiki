@@ -8,7 +8,7 @@
 
 - [xForms Guide](/Front-End-Developer-Guide/xForms-Guide)
 
-- [Setting up eCommerce](/Front-End-Developer-Guide/Setting-up-eCommerce)
+- [Setting up eCommerce](/Front-End-Developer-Guide/eCommerce-Setup)
 
 This documentation is aimed to assist in the development of Design Themes and implmenting ProteanCMS for a new website/
 
