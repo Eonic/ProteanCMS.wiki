@@ -6,16 +6,16 @@ Below are the methods you will find in Cart.vb file from folder ProteanCMS/CMS/C
 
 #Methods
 
-getProcessName : It is returning current status of the order, based on the input cratprocess enum.
+*getProcessName* : It is returning current status of the order, based on the input cratprocess enum.
 
-InitializeVariables : This method actually used to initialize all variables values from config settings or with the default value. This method creates a cart object as well with entire Cart
+*InitializeVariables* : This method actually used to initialize all variables values from config settings or with the default value. This method creates a cart object as well with entire Cart
 based on session id and card id.
 
-writeSessionCookie: to persists the session cookie.
+*writeSessionCookie* : to persists the session cookie.
 
-clearSessionCookie: clear ewSession cookie so cart doesn't get persisted
+*clearSessionCookie*: clear ewSession cookie so cart doesn't get persisted
 
-checkButtons: identify command based on morequest.
+*checkButtons*: identify command based on morequest.
 
 *CreateCartElement* : Initialize cart xml element with baisc details like currency,order etc.
 
