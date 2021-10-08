@@ -1,4 +1,4 @@
-Below are the methods you will find in Cart.vb file from folder ProteanCMS/CMS/Cart folder.
+Below are the methods you will find in Cart.vb file from folder ProteanCMS/CMS/Cart.
 
 #variables
     mnCartId : its a global variable can contain cartId for the session when order created.
@@ -20,6 +20,13 @@ This method creates a cart object as well with entire Cart based on session id a
 *CreateCartElement* : Initialize cart xml element with baisc details like currency,order etc.
 
 *apply* : Main function of cart 
+
+*purchaseActions* : 
+This method is to save order details from Protean to Client database. Its bespoke method to setup the class and method from config file with providers.
+Data will pass to the third party/client database by invoking method from the provider
+ - get Providername from Protean.cart.config setting
+ - class name and method name will be referred from web.config "protean/accountingProviders" 
+
 
 
 
