@@ -73,3 +73,22 @@ Once a feed is transformed the feed XML can contain settings to define how the f
 ## Instance Extras
 
 Please see the dll for details ProcessInstanceExtras
+
+
+## Automation using Task Scheduler
+
+Open Task Scheduler
+Create New Task
+Give Title
+Tick Run Weather logged in or not
+Set Trigger for daily ?
+
+Actions - Start a program
+Program/Script
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Add Arguments
+
+-File F:\HostingSpaces\client\site.co.uk\_Jobs\script.ps1
+
+
+
