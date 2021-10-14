@@ -49,3 +49,4 @@ log4net.dll
 Judopaydotnet.dll
 fluentValidation.dll
 
+These should be added to the project when building and the Protean.Providers.Payment.Judopay Project in the solutions.
