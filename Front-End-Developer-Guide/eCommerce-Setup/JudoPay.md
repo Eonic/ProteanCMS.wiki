@@ -1,4 +1,8 @@
+We assume you have a ProteanCMS website setup and running locally on Local IIS in Visual Studio, with a root default.ashx and root bin.
+
 Add Protean.Providers.Payment.JudoPay the solution and add it as a reference to the website project.
+
+This is found in the Protean_AddOns Repo, note, for access to this contact Eonic Digital LLP.
 
 Copy 
 
