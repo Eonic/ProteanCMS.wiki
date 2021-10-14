@@ -42,3 +42,10 @@ Goto protean admin > Ecommerce > Settings > PaymentProviders
 
 Add Judopay and complete the settings.
 
+DLL's required.
+
+Protean.Providers.Payment.judopay.dll
+log4net.dll
+Judopaydotnet.dll
+fluentValidation.dll
+
