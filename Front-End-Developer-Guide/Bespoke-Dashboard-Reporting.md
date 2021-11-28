@@ -12,3 +12,17 @@ Where "Trade Applications For Approval" is the name of the box on the dashboard 
 The stored procedure should return a single value.
 
 The URL contains a direct shortcut to the relevant page within the CMS.
+
+The following stored proceedure returns the number of users in a group with an ID of 2902
+
+
+```
+CREATE PROCEDURE spTradeApplications 
+AS
+BEGIN
+	SET NOCOUNT ON;
+	SELECT count(nDirParentId) from tblDirectoryRelation where nDirParentId = 2902
+END
+GO
+```
+
