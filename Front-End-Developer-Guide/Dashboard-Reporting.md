@@ -7,8 +7,8 @@ If the site does not have an admin/adminmenu.xml file create it with the followi
         </MenuItem>
 </AdminMenu>
 ```
-Where "TradeApplications" is the name of a protean.cms.config setting that contains the name of a stored proceedure. We do not want to pass the name of a stored proceedure through for security reasons.
+Where "Trade Applications For Approval" is the name of the box on the dashboard and "TradeApplications" is the name of a protean.cms.config setting that contains the name of a stored procedure. We do not want to pass the name of a stored procedure through for security reasons.
 
-The stored proceedure should return a single value.
+The stored procedure should return a single value.
 
-The URL contains a direct shortcut to the relevent page within the CMS.
+The URL contains a direct shortcut to the relevant page within the CMS.
