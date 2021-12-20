@@ -215,6 +215,7 @@ into the following GAC folder.
 
 C:\Windows\Microsoft.NET\assembly\GAC_MSIL\TidyHTML5Managed\v4.0_1.1.5.0__0e5e11efc3341916
 
+libwebp.dll is required in the C:\Windows\System32 folder
 
 ### To enable .Less
 
