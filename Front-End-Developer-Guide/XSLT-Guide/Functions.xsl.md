@@ -8,6 +8,16 @@
    </xsl:with-param>
 </xsl:call-template>
 ```
+# truncateString
+Returns a string. The First argument is the string to be truncated.  The Second argument is the maximum character length that the string is to be truncated to. This function Truncates the string to last whole word and adds ellipses on to the end -->
+```
+<xsl:call-template name="truncateString">
+    <xsl:with-param name="string">
+	<xsl:value-of select="OurNode/node()"/>
+     </xsl:with-param>
+     <xsl:with-param name="length" select="'500'"/>
+</xsl:call-template>
+```
 # cleanXhtml
 
 this passes html through XSLT to rebuild the nodes and you can apply a cleanXhtml template to any specific match to change it. Really handy if you want to fix something output in TinyMCE
