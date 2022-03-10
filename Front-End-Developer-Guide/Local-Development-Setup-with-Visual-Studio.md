@@ -1,3 +1,17 @@
+First Clone ProteanCMS to D:/HostingSpaces/ProteanCMS
+and 
+ProteanCMS-AddOns to D:/HostingSpaces/ProteanCMS-AddOns
+
+Open ProteanCMS.Sln in Visual Studio.
+
+In the package manager console run...
+
+`Update-Package -reinstall`
+
+This will get all the lastest 3td Party Packages.
+
+
+
 Now you can create the solution
 
 In Visual Studio create a blank solution file and save in 
