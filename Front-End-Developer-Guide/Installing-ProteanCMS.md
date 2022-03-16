@@ -183,14 +183,6 @@ To
 ```
 <requestFiltering allowDoubleEscaping="True">
 ```
-**Step 5**
-
-In the machine level web.config you need
-```
-<httpRuntime requestValidationMode=" 2.0" />
-```
-If you are running in 64 bit you should change both 64 and 32 bit versions of the machine levels web.config and also each .Net version you intend using.
-
  
 **Step 6. SQL Server Configuration for Backup**
  
