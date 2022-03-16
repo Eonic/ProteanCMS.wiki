@@ -181,7 +181,7 @@ To
 ```
 **Step 5**
 
-if you are running .Net4 then in the machine level web.config you need
+In the machine level web.config you need
 ```
 <httpRuntime requestValidationMode=" 2.0" />
 ```
