@@ -48,9 +48,9 @@ The following packages are a minimum requirement to run ProteanCMS:
 
 - Products / Server - IIS 8 Recommended Configuration
 - Products / Server - URL Rewrite 2.0
-- Products / Database - SQL Server Express 2016
+- Products / Database - SQL Server 2018
 - Our preference is build sites using Visual Studio 2019
-- Products / Database - SQL Server 2016 Management Studio
+- Products / Database - SQL Server Management Studio Latest
 - The installer will retrieve all required files from the internet.  (Installing certain features may take some time.)
 
 When installation completes you will be ready to begin configuring ProteanCMS.
@@ -75,11 +75,11 @@ Edit the machine level Web.Config at
 
 For 64 bit machines-
 
-C:\Windows\Microsoft.NET\Framework64\v2.0.50727\CONFIG\web.config
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\CONFIG\web.config
 
 For 32 bit machines-
 
-C:\Windows\Microsoft.NET\Framework\v2.0.50727\CONFIG\web.config
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\CONFIG\web.config
 
 See the following block of code added by the installer.
 
