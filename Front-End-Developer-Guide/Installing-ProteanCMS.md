@@ -57,7 +57,9 @@ When installation completes you will be ready to begin configuring ProteanCMS.
 
 **Step 2. Installing ProteanCMS Core Files**
 
-Download the ProteanCMS installer accessible via your partner logon and run the installation.
+Download the ProteanCMS installer from the Git Project and run the installation here.
+
+D:\HostingSpaces\ProteanCMS\GACInstaller\bin\Release
 
 We recommend creating websites in the following directory Structure
 
