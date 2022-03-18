@@ -83,7 +83,7 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\CONFIG\web.config
 
 For 32 bit machines-
 
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\CONFIG\web.config
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\CONFIG\web.config
 
 See the following block of code added by the installer.
 
