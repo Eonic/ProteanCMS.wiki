@@ -9,5 +9,14 @@ We use the pageID to return XML containing all the data for rendering on the pag
 We then parse the XML against XSLT templates to translate the page into HTML.
 
 We then return the HTML for the page in our response.
+::: mermaid
+ graph TD;
+    Browser_Page_Request-->URL_Rewrite;
+URL_Rewrite-->Default.ashx;
+Default.ashx-->ProteanCMS.DLL
+ProteanCMS.DLL-->Get_Page_XML;
+Get_Page_XML-->Parse-XML-with-XSLT;
+Parse-XML-with-XSLT-->Return_Page_HTML;
+:::
 
 
