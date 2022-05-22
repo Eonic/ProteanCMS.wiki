@@ -10,8 +10,8 @@ We then parse the XML against XSLT templates to translate the page into HTML.
 
 We then return the HTML for the page in our response.
 ::: mermaid
- graph TD;
-    Browser_Page_Request-->URL_Rewrite;
+ graph LR;
+    Step1(Browser Page Request)-->URL_Rewrite;
 URL_Rewrite-->Default.ashx;
 Default.ashx-->ProteanCMS.DLL
 ProteanCMS.DLL-->Get_Page_XML;
