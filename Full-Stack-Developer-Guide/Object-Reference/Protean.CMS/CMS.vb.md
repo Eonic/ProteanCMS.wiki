@@ -2,7 +2,10 @@
                          
 Returns the HTML for the page, by first checking if there is a cached version of the page, if not then it will build the page by calling GetPageXml() to return the XML of the content of the page and then parsing it through the XSLT template processor to return the HTML for the page.
 
+### GetPageXML()
 
+
+### BuildPageXml()
 
 
 ### GetPageContentFromSelect
