@@ -4,9 +4,10 @@ Returns the HTML for the page, by first checking if there is a cached version of
 
 ### GetPageXML()
 
+First Calls BuildPageXml() then it runs a bunch of processes to handle any customer actions or workflows that need to be performed on the page. Such as AddCart(), MembershipProcess(), ContentActions(), Adding Related Content, Processing Reports, Processing Calendars etc.
 
 ### BuildPageXml()
-
+This is concerned with building the XML for the page and pulling the content for the page from the database.
 
 ### GetPageContentFromSelect
 
