@@ -1,3 +1,5 @@
+
+
 First Clone ProteanCMS to D:/HostingSpaces/ProteanCMS and ProteanCMS-AddOns to D:/HostingSpaces/ProteanCMS-AddOns
 
 Open ProteanCMS.Sln in Visual Studio.
@@ -10,11 +12,19 @@ This will get all the lastest 3rd Party Packages.
 
 Now you can create the solution
 
-In Visual Studio create a blank solution file and save in
+We recommend the use Git for managing projects so first you need to create an empty Repo in Git and clone it to your local server we recommend using a folder D:/hostingspaces/YourClients/repo-name
 
-D:\HostingSpaces\YourClients\clientname
+In Visual Studio create a blank solution file and save in D:/hostingspaces/YourClients/repo-name/solution
 
-Add website to to Solution
+Create your local website in IIS, we use hostfileeditor to create a local hostname using local.mywebsite.com as the hostname. in the folder D:/hostingspaces/YourClients/repo-name/wwwroot
+
+Copy the wwwrootV6 into a website folder  
+
+Modify the theme paths in admin.xsl and shared.xsl for the /ptn files to ../../../../../ (x5)
+
+Add website to the Solution
+
+Ensure the website is set to Framework 4.7.2
 
 Add Existing Project:
 
