@@ -1,4 +1,4 @@
-
+**For your first project do this**
 
 First Clone ProteanCMS to D:/HostingSpaces/ProteanCMS and ProteanCMS-AddOns to D:/HostingSpaces/ProteanCMS-AddOns
 
@@ -10,15 +10,25 @@ Update-Package -reinstall
 
 This will get all the lastest 3rd Party Packages.
 
+**Subsequent projects start here**
+
 Now you can create the solution
 
-We recommend the use Git for managing projects so first you need to create an empty Repo in Git and clone it to your local server we recommend using a folder D:/hostingspaces/YourClients/repo-name
+We recommend the use Git for managing projects so first you need to create an empty Repo in Git and clone it to your local machine we recommend using a folder D:/hostingspaces/YourClients/repo-name.
 
-In Visual Studio create a blank solution file and save in D:/hostingspaces/YourClients/repo-name/solution
+If you are using Azure Devops, once you have create a project, go to the project and click Repos on the left menu. If a new project there will be an empty repo to clone.
 
-Create your local website in IIS, we use hostfileeditor to create a local hostname using local.mywebsite.com as the hostname. in the folder D:/hostingspaces/YourClients/repo-name/wwwroot
+For a new repo for a project with existing repos, click the top bar repo-name dropdown to add a new repo or switch between available ones.
+
+Copy the Repo URL an open visual studio choose the clone repo option paste the URL and specify the local directory... D:/hostingspaces/YourClients/**your-local-project-name** (we suggest just the client name)
+
+In Visual Studio create a blank solution and save in D:/hostingspaces/YourClients/**your-local-project-name**
+
+Create your local website in IIS, we use hostfileeditor to create a local hostname using local.**mywebsite**.com as the hostname. in the folder D:/hostingspaces/YourClients/repo-name/wwwroot
 
 Copy the wwwrootV6 into a website folder  
+
+Create a new database and update the databasename and credentials in protean.web.config
 
 Modify the theme paths in admin.xsl and shared.xsl for the /ptn files to ../../../../../ (x5)
 
