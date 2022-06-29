@@ -221,13 +221,13 @@ Download Visual Studio 2019 for Windows & Mac (microsoft.com)
 
 You need to manually copy files in
 
-ProteanCMS\Assemblies\Copy To ClearScript in GAC
+ProteanCMS\Assemblies\Copy To System32
 
 To 
 
-C:\Windows\Microsoft.NET\assembly\GAC_MSIL\ClearScript\v4.0_5.5.6.0__935d0c957da47c73
+C:\Windows\System32
 
-![jsengine.png](/.attachments/jsengine-8f40802a-c649-44ab-b15c-ff48d12b2297.png)
+
 
 To enable .Less
 
