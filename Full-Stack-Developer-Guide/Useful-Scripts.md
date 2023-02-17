@@ -6,3 +6,15 @@ delete from tblAudit where nAuditKey in (Select nAuditId from tblContent where c
 
 delete from tblContent where cContentSchemaName = 'Job'
 ```
+
+
+
+to rename countries for existing contacts
+
+```
+Update tblCartContact
+set cContactCountry = 'England' 
+where cContactCountry = 'uk' 
+and  nContactDirId <> 0 
+and  nContactCartId = 0 
+```
