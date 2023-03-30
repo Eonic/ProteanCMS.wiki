@@ -10,15 +10,14 @@ However if you want to run ProteanCMS as an isolated standalone web application 
  
 To Run ProteanCMS locally for development purposes, so you can run the website on your machine to make changes independently of the live hosted website follow these instructions.
 
-The best place to start is by downloading the Microsoft Web Platform installer.
-
-https://www.microsoft.com/web/downloads/platform.aspx
 
 From here you will need to install the following...
 
 **IIS Recommended Configuration**
 
 URL Rewrite 2.0
+https://www.iis.net/downloads/microsoft/url-rewrite
+
 Microsoft SQL Express LocalDB Edition 
 or have an accessible SQL Server 2016 or later on your local network.
 
@@ -235,5 +234,9 @@ Add the following handler mapping for *.less
 
 BundleTransformer.Less.HttpHandlers.LessAssetHandler, BundleTransformer.Less, Version=1.9.215.0, Culture=neutral, PublicKeyToken=973c344c93aac60d
 
+and the same for sass
+Add the following handler mapping for *.scss and *.sass
+
+BundleTransformer.SassAndScss.HttpHandlers.SassAndScssAssetHandler, BundleTransformer.SassAndScss, Version=1.12.36.0, Culture=neutral, PublicKeyToken=973C344C93AAC60D
 
 ![lessetup.png](/.attachments/lessetup-a04b9a4d-6b28-44ea-a671-e39c9bcbba32.png)
