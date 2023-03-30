@@ -15,6 +15,8 @@ From here you will need to install the following...
 
 **IIS Recommended Configuration**
 
+![image.png](/.attachments/image-dfc9ecb8-9bfe-46a6-bc16-20ce9d1992b2.png)
+
 URL Rewrite 2.0
 https://www.iis.net/downloads/microsoft/url-rewrite
 
