@@ -4,6 +4,7 @@ chrome://net-internals/#hsts    (works in all Chromium browsers)
 or you can use browser specific versions like:
 
 edge://net-internals/#hsts
+
 brave://net-internals/#hsts
 
 
