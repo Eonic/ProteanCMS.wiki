@@ -204,6 +204,10 @@ Also you must enable Filestream options using the SQL Server Configuration Manag
 
 **Step 7 - Additional DLLs**
 
+Install Microsoft Visual C++ 2010 Service Pack 1 Redistributable Package from here.
+
+https://www.microsoft.com/en-gb/download/details.aspx?id=26999
+
 You then need to manually copy the Tidy.x64.dll and Tidy.x86.dll 
 
 from ProteanCMS\Assemblies\NonNuget
