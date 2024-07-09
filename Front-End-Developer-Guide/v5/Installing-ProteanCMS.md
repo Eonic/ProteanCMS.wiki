@@ -22,22 +22,10 @@ https://www.iis.net/downloads/microsoft/url-rewrite
 
 Microsoft SQL Express LocalDB Edition 
 or have an accessible SQL Server 2016 or later on your local network.
-
-Once these are installed go to options and add the following custom feed
-
-http://www.proteancms.com/deploy/feed.xml
-
-Click Add Feed and then OK
-
-Navigate to Applications and CMS
-
-Scroll to the bottom and you should find EonicWeb5 CMS (standalone)  click Add
-
-Click Install and follow the instructions..
  
 **Machine Level Installation**
  
-First of all to access the machine level installation you need to be signed up as an ProteanCMS Partner Programme
+
 
 **Step 1. Install the Pre-requisites**
 
@@ -50,9 +38,8 @@ The following packages are a minimum requirement to run ProteanCMS:
 - Products / Server - IIS 8 Recommended Configuration
 - Products / Server - URL Rewrite 2.0
 - Products / Database - SQL Server 2018
-- Our preference is build sites using Visual Studio 2019
+- Our preference is build sites using Visual Studio 2022
 - Products / Database - SQL Server Management Studio Latest
-- The installer will retrieve all required files from the internet.  (Installing certain features may take some time.)
 
 When installation completes you will be ready to begin configuring ProteanCMS.
 
