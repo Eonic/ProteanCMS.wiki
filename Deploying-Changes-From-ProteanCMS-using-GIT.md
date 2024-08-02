@@ -2,26 +2,10 @@
 
 ## Prerequisites
 
-Build a new version of the GACinstaller
-
-Change version numbers to 6.1.x.0 in 
-
-- Protean.CMS
-
-- Protean.Tools
-
-- ProteanCMS.Installer
-
-- ProteanCMS.Installer.Actions
-
-- Protean.Providers.Messaging.CampaignMonitor
-
 ## Note: it is worth considering updating any dependancies at this point ensuring they are referenced in both the installer and the Actions
 
-Build the Wix Project to create the installer.
-
 1. **Install the Latest Version of the GAC Installer Locally**  
-   Ensure that you have the latest version of the GAC Installer installed on your local machine.
+   Ensure that you have the latest version of the GAC Installer installed on your local machine by building the **WiX project**.
 
 2. **Verify GAC Installation**  
    Navigate to `C:\Windows\Microsoft.NET\assembly\GAC_MSIL\ProteanCMS` and check that the latest version is installed and that no versions have been skipped.
@@ -30,7 +14,12 @@ Build the Wix Project to create the installer.
    Ensure that the `machine.config` file has the most up-to-date references. If the `machine.config` file is outdated, build `ProteanCMS.Installer.Action` in the ProteanCMS project to update the dependencies located in `machine.config`.
 
 4. **Check Version Numbers**  
-   Verify that the version numbers within the ProteanCMS project are correct and end in a zero.
+   Verify that the version numbers within the ProteanCMS project are correct and follow the format 6.1.x.0 in the following files:
+- Protean.CMS
+- Protean.Tools
+- ProteanCMS.Installer
+- ProteanCMS.Installer.Actions
+- Protean.Providers.Messaging.CampaignMonitor
 
 5. **Clean and Rebuild the Project**  
    Perform a clean and rebuild of the project.
@@ -55,7 +44,6 @@ Build the Wix Project to create the installer.
    git fetch --all
    git reset --hard HEAD
    git pull origin/master
-
 4. Run the **GAC Installer** and check the version is correct.
 
 5. Check the websites are still up and running that are on the server and check the DLL being used by viewing page source. (Also check that an old version isn't cached on your machine)
