@@ -5,6 +5,9 @@ cd f:\hostingspaces\ProteanCMS
 git init
 git remote add -f origin https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS
 
+If external to Eonic you can pull from Github here https://github.com/Eonic/ProteanCMS.git
+
+
 git config core.sparseCheckout true
 
 echo "V6_wwwroot/ptn/" >> .git/info/sparse-checkout
