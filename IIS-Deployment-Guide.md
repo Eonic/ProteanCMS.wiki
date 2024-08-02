@@ -1,3 +1,7 @@
+We recommend a root folder on a webserver called HostingSpaces
+
+This example assumes it is located on f: drive.
+
 Install Git Client and open GITBASH
 
 mkdir f:\hostingspaces\ProteanCMS
