@@ -1,6 +1,24 @@
-# ProteanCMS Installation and Deployment Guide
+# ProteanCMS GAC Build and Deployment Guide
 
 ## Prerequisites
+
+Build a new version of the GACinstaller
+
+Change version numbers to 6.1.x.0 in 
+
+- Protean.CMS
+
+- Protean.Tools
+
+- ProteanCMS.Installer
+
+- ProteanCMS.Installer.Actions
+
+- Protean.Providers.Messaging.CampaignMonitor
+
+## Note: it is worth considering updating any dependancies at this point ensuring they are referenced in both the installer and the Actions
+
+Build the Wix Project to create the installer.
 
 1. **Install the Latest Version of the GAC Installer Locally**  
    Ensure that you have the latest version of the GAC Installer installed on your local machine.
@@ -37,6 +55,7 @@
    git fetch --all
    git reset --hard HEAD
    git pull origin/master
+
 4. Run the **GAC Installer** and check the version is correct.
 
 5. Check the websites are still up and running that are on the server and check the DLL being used by viewing page source. (Also check that an old version isn't cached on your machine)
