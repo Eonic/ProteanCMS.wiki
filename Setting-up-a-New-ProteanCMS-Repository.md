@@ -22,7 +22,7 @@
    - Copy all files from this directory into the newly created repository.
 
 4. **Configure IIS:**
-   - Set up IIS for the new website. Refer to the [IIS Setup Guide](link-to-guide) for detailed instructions.
+   - Set up IIS for the new website. Refer to the [IIS Setup Guide](https://eonicsource.visualstudio.com/ProteanCMS/_wiki/wikis/Protean%20CMS%20Wiki/327/Creating-a-New-IIS-Server-for-Local-Builds-with-ProteanCMS) for detailed instructions.
 
 5. **Open and Configure Visual Studio:**
    - Open Visual Studio and select 'Create New Project'.
