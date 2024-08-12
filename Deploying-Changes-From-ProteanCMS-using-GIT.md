@@ -59,3 +59,6 @@
 3. Ensure that all packages are upgraded
 
 Congratulations! All changes that have been made have been successfully deployed to **Web06**!
+
+###Deployment Diagram
+![Deployment Diagram.png](/.attachments/Deployment%20Diagram-a0c30dc7-274e-483b-9c15-02ef96553fc0.png)
