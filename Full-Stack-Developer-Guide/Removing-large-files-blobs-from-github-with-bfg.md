@@ -6,8 +6,8 @@ Steps to clean large files from Repository
 4) Call batchfile 'LargeFileRemovalFromGitHub' with parameter repository path and git name
   eg LargeFileRemovalFromGitHub git://example.com/some-big-repo.git some-big-repo.git
 
-5) Once executed batch file it wil upfate git hub with reduced blob/large files from the github
-Note: makesure bfg jar file and batch file should be at same level in folder structure.
+5) Once executed batch file it wil update git hub with reduced blob/large files from the github
+Note: make sure bfg jar file and batch file should be at same level in folder structure.
 
-refercne for bfg
+reference for bfg
 https://rtyley.github.io/bfg-repo-cleaner/
