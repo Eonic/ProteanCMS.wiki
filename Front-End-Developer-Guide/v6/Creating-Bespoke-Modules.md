@@ -28,7 +28,7 @@ Create a modules root folder in the root of the website and create another folde
 
 The fastest way to start with the creation of a bespoke module is to copy an existing module that we have already created.
 
-So to kick this off in this example let's copy the contents of the faq module and add it to the newly created folder within your imports.
+So to kick this off in this example let's copy the contents of the faq module and add it to the newly created folder within your imports as it is the simplest.
 
 This should include:
 - faq-list.xml
@@ -37,5 +37,9 @@ This should include:
 - faqs.scss
 - manifest.xml
 
-After they have been copied into the folder that you have created 
+After they have been copied into the folder that you have created you're going to want to start editing all these files and replacing any reference to `FAQ` to a related name that you have called you're bespoke module.
+
+As a warning, you're going to need to keep the name of `manifest.xml` but there will be names within that you will need to be changed to reflect the new naming scheme for the other files.
+
+
 
