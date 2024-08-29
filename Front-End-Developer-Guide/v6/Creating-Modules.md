@@ -18,3 +18,11 @@ style.scss - Any css required for the module
 
 Any Images or javascript used within the module
 
+---
+
+## Prerequisites
+Make sure that you have the latest version of ProteanCMS.
+
+## Creating the Bespoke Module
+Create a modules root folder in the root of the website and create another folder within with the name of the bespoke module that you're creating.
+
