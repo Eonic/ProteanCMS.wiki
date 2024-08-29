@@ -37,9 +37,27 @@ This should include:
 - faqs.scss
 - manifest.xml
 
-After they have been copied into the folder that you have created you're going to want to start editing all these files and replacing any reference to `FAQ` to a related name that you have called you're bespoke module.
+After they have been copied into the folder that you have created you're going to want to start editing all these files and replacing any reference to `FAQ` to a related name that you've called you're bespoke module.
+
+You're also going to want to make the changes to the file that is necessary for the information that's going to be imported.
 
 As a warning, you're going to need to keep the name of `manifest.xml` but there will be names within that you will need to be changed to reflect the new naming scheme for the other files.
 
+After you've made all of the necessary changes that you need you will need to navigate to the `InstalledModules.xsl` file so that the new module that you've created has been included. It should look something like this:
+```xml
+<xsl:import href="../modules/[BespokeModuleName]/[BespokeModuleName].xsl"/>
+``` 
+
+## Adding The Bespoke Module to The Page
+
+Now that the module has been created it's time to add it to a page and test it. 
+
+Firstly you're going to want to run your project and navigate to the page that you would like to add the module to. 
+
+Once your on the page, in the main area you are going to want to select the edit button which will display all of the different items that you can add to your page. 
+
+You now are going to select the bespoke module that you just created and add it to the page.
+
+Congratulations you have now created and added a bespoke module to you web page!
 
 
