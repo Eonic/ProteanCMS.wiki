@@ -24,11 +24,11 @@ Any Images or javascript used within the module
 Make sure that you have the latest version of ProteanCMS.
 
 ## Creating the Bespoke Module
-Create a modules root folder in the root of the website and create another folder within with the name of the bespoke module that you're creating.
+Create a modules folder in the root of the website and create another folder within with the name of the bespoke module that you're creating.
 
 The fastest way to start with the creation of a bespoke module is to copy an existing module that we have already created.
 
-So to kick this off in this example let's copy the contents of the faq module and add it to the newly created folder within your imports as it is the simplest.
+So to kick this off in this example let's copy the contents of the faq module located in `ptn\modules\faqs` and add it to the newly created folder within your imports as it is the simplest.
 
 This should include:
 - faq-list.xml
