@@ -1,15 +1,3 @@
-- [Installing ProteanCMS](Front-End-Developer-Guide/Installing-ProteanCMS)
-
-- [Setting up a new website in ProteanCMS](Front-End-Developer-Guide/Setting-up-a-new-website-in-ProteanCMS)
-
-- [Developing Themes](Front-End-Developer-Guide/Developing-Themes)
-
-- [XSLT Guide](Front-End-Developer-Guide/XSLT-Guide)
-
-- [xForms Guide](Front-End-Developer-Guide/xForms-Guide)
-
-- [Setting up eCommerce](Front-End-Developer-Guide/eCommerce-Setup)
-
 This documentation is aimed to assist in the development of Design Themes and implmenting ProteanCMS for a new website/
 
 ## Skills Required
@@ -26,3 +14,24 @@ HTML5 / CSS3 / .Less / Jquery / Bootstrap3 / XSLT / GIT / Visual Studio / MSSQL 
 - To be able to override specific module and content type templates to make specific layout changes.
 - To finesse / snag a theme for a client once the content is in place.
 - Cross Browser & Device Testing
+
+---
+
+## Navigation 
+
+---
+
+### Getting Started
+- [Installing ProteanCMS](Installing-ProteanCMS)
+
+- [Setting up a new website in ProteanCMS](Setting-up-a-new-website-in-ProteanCMS)
+
+- [Developing Themes](Developing-Themes)
+
+
+### Development Guides
+- [XSLT Guide](XSLT-Guide)
+
+- [xForms Guide](xForms-Guide)
+
+- [Setting up eCommerce](eCommerce-Setup)
