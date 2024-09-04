@@ -31,8 +31,8 @@
 
 ---
 
-### Relate Content
-[Here](Relate-Content)
+### Relate Search
+[Here](Relate-Search)
 
 ---
 
