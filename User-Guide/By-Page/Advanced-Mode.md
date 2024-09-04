@@ -1,4 +1,4 @@
-#Advanced Mode
+# Advanced Mode
 
 Here you can edit the content of a page using the same buttons as in the edit page mode, but all the content is listed by content type.
 
@@ -7,7 +7,11 @@ To edit a piece of content, scroll to the relevant content type, expand that sec
 You can also move, copy, hide and add new pieces of content here. Read more about using edit buttons.
 
 ---
-##Navigation 
+## Navigation 
 
-###Back to By Page
+---
+
+### Back to By Page
 [Here](By-Page)
+
+---
