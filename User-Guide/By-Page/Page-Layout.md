@@ -1,4 +1,4 @@
-#About Page Layout
+# About Page Layout
 
 To change the layout of the page you are on, click the page layout link in the menu at the top of the admin system.
 
@@ -18,7 +18,7 @@ To create additional changes to the page layout, you can add column layout modul
 
 ---
 
-##Navigation
+## Navigation
 
 ---
 ### Back to By Page
