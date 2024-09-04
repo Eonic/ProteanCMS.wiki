@@ -34,3 +34,14 @@ Completed by clicking and dragging the module to the desired location
 To delete a module, hide it first
 Version history may or may not be activated on your website 
 From left to right, the bottom icons move the module within the column: to the top, up, down or to the bottom
+
+---
+
+##Navigation
+
+---
+
+###Back to By Page
+[Here](By-Page)
+
+---
