@@ -8,9 +8,9 @@
 [Here](Getting-Started)
 
 ---
-###Logging On To The Admin System
-[Here](Logging-On-To-The-Admin-System)
+###By Page
+[Here](By-Page)
 
 ---
-###Contact Form
-[Here](Contact-Form)
+###Edit Menu
+[Here](Edit-Menu)
