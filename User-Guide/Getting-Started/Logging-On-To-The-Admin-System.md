@@ -1,4 +1,4 @@
-#Logging on to the admin system
+# Logging on to the admin system
 
 ---
 
@@ -19,7 +19,7 @@ Once logged in you can create another user account if needed as showed in the fo
 ## Navigation
 
 ---
-###Back To Getting Started
+### Back To Getting Started
 [Here](Getting-Started)
 
 ---
