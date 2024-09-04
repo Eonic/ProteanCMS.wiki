@@ -1,8 +1,11 @@
-#Getting Started
+
+
+##Navigation
 
 ---
 
-##Navigation
+###Getting Started
+[Here](Getting-Started)
 
 ---
 ###Logging On To The Admin System
