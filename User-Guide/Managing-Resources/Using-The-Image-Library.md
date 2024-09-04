@@ -44,6 +44,14 @@ Permanently deletes the image
 
 ---
 
+##Adding an Image to The Resource Library
+Click the Upload Files  button to add images to the resource library . This opens up a window which allows you to browse the file structure on your computer and choose images. There are only certain formats you can use on web pages, the most common being JPEG, PNG and GIF. It's also important that images are prepared correctly.
+
+Sub folders are used to organise the library. It's ok to place images at the top level, but add too many and you'll have a long list to scroll through! Once files are added to a folder they cannot be moved through the admin system. If you would like to move an image to another folder you will need to delete if from the folder and add it again in the correct folder. If you have used this image in any of your site's content, you will need to update this with the new location.
+
+Please note that if you would like to update an image within the resource library  using the same name as an earlier version, you must delete the original image from the resource library before uploading the new version, otherwise the new file will not be added. Alternatively, you can upload the new version with a different name, but you will need to make sure you update any content in your site which uses the image.
+---
+
 ##Navigation
 
 ---
