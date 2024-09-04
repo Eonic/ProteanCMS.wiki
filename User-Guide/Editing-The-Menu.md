@@ -27,3 +27,34 @@ Location lets content from one page appear on other pages. If you edit the conte
 To delete a module, hide it first
 Version history may or may not be activated on your website 
 From left to right, the bottom icons move the module within the column: to the top, up, down or to the bottom
+
+---
+
+##Navigation
+
+---
+
+###Creating New Pages
+[Here](Creating-New-Pages)
+
+---
+
+###Move An Existing page
+[Here](Move-An-Existing-Page)
+
+---
+
+###Copy A Page
+[Here](Copy-A-Page)
+
+---
+
+###Delete A Page
+[Here](Delete-A-Page)
+
+---
+
+###Back to User Guide
+[Here](User-Guide)
+
+---
