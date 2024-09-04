@@ -1,52 +1,52 @@
+#User Guide
 
-
-##Navigation
+## Navigation
 
 ---
 
-###Getting Started
+### Getting Started
 [Here](Getting-Started)
 
 ---
-###By Page
+### By Page
 [Here](By-Page)
 
 ---
-###Edit Menu
+### Edit Menu
 [Here](Edit-Menu)
 
 ---
-###Managing Resources
+### Managing Resources
 [Here](Managing-Resources)
 
 ---
-###Web Settings
+### Web Settings
 [Here](Web-Settings)
 
 ---
-###Awaiting Approval
+### Awaiting Approval
 [Here](Awaiting-Approval)
 
 ---
-###Content
+### Content
 [Here](Content)
 
 ---
-###Modules
+### Modules
 [Here](Modules)
 
 ---
-###List Modules Content
+### List Modules Content
 [Here](List-Modules-Content)
 
 ---
-###Membership
+### Membership
 [Here](Membership)
 
 ---
-###Web Performance
+### Web Performance
 [Here](Web-Performance)
 
 ---
-###Email Setup
+### Email Setup
 [Here](Email-Setup)
