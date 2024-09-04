@@ -23,3 +23,14 @@ The first two fields in the right column are Page Name and Display Name . Usuall
 The page navigation and links  section allows you to redirect one page to another. This can be useful if you would like multiple menu links to point to the same page within your site, or if you would like a link in your site's navigation to point to another website.
 
 The Description text-area allows you to add a description for the page which will be shown in the sub page list module.
+
+---
+
+##Navigation
+
+---
+
+###Back to Editing The Menu
+[Here](Editing-The-Menu)
+
+---
