@@ -82,3 +82,4 @@ You will notice that the bottom half of the form is always the same below is a b
 **Animation Exit Speed** - The speed in milliseconds of the transition to move the Caption out from the Slide at the defined time point. The Higher the number the slower the exit speed.
 
 **Animation Exit Easing** - The Easing Art how the caption is moved out from the slide.
+
