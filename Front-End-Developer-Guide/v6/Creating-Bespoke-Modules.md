@@ -16,6 +16,8 @@ manifest.xml - XML containing the configuration details of the module and conten
 
 form.xml - XForms for the module/content type usually named after the content type and specified in the manifest.xml
 
+module.xsl - An xsl containing the handling of the data that is being passed through via the xForms within the same module. Usually named after the content type
+
 style.scss - Any css required for the module
 
 Any Images or javascript used within the module
@@ -62,4 +64,10 @@ You now are going to select the bespoke module that you just created and add it 
 
 Congratulations you have now created and added a bespoke module to you web page!
 
+---
 
+# Editing Your Bespoke Module
+
+## Templates
+
+You can create templates in the xsl file of your document that you can then
