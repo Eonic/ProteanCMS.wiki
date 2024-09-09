@@ -195,33 +195,19 @@ Install Microsoft Visual C++ 2010 Service Pack 1 Redistributable Package from he
 
 https://www.microsoft.com/en-gb/download/details.aspx?id=26999
 
-You then need to manually copy the Tidy.x64.dll and Tidy.x86.dll 
+You then need to manually copy some dlls
 
-from ProteanCMS\Assemblies\NonNuget
+from ProteanCMS\Assemblies\Copy To System32
 
-into the following GAC folder.
+into C:\\Windows\System32.
 
-C:\Windows\Microsoft.NET\assembly\GAC_MSIL\TidyHTML5Managed\v4.0_1.1.5.0__0e5e11efc3341916
+and 
+from ProteanCMS\Assemblies\Copy To Clearscript in GAC
 
-libwebp.dll is required in the C:\Windows\System32 folder
+into C:\\Windows\Microsoft.Net\assembly\GAC_MSIL\Clearscript.V8\v4.xxxxetc\
+
 
 ### To enable .Less
-
-Install Visual c++ redistributable
-
-Download Visual Studio 2019 for Windows & Mac (microsoft.com)
-
-You need to manually copy files in
-
-ProteanCMS\Assemblies\Copy To System32
-
-To 
-
-C:\Windows\System32
-
-
-
-To enable .Less
 
 Add the following handler mapping for *.less
 
