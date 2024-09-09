@@ -34,13 +34,11 @@ Modify the theme paths in admin.xsl and shared.xsl for the /ptn files to ../../.
 
 Add website to the Solution
 
-Ensure the website is set to Framework 4.7.2
+Ensure the website is set to Framework 4.8
 
 Add Existing Project:
 
 D:\HostingSpaces\ProteanCMS\Assemblies\Protean.Tools
-
-D:\HostingSpaces\ProteanCMS\Assemblies\Protean.Tools.Csharp
 
 D:\HostingSpaces\ProteanCMS\Assemblies\ProteanCMS
 
