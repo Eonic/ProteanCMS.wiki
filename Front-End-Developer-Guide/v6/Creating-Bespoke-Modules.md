@@ -1,3 +1,5 @@
+# Creating Modules
+
 Modules are features within the CMS that can be placed on blocks within pages.
 
 Every module is organised into a folder and they can have several locations within the system.
