@@ -1,4 +1,4 @@
-# Creating Modules
+# Creating Bespoke Modules
 
 Modules are features within the CMS that can be placed on blocks within pages.
 
