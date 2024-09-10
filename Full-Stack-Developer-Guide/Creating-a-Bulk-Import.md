@@ -2,28 +2,15 @@
 
 Make sure that you have the latest version of ProteanCMS.
 
+We can create a bespoke import of a range of different filetypes and database connections.
+
+We can import from xlsx and xls files they get converted to XML and then XSLT is passed against them.
+
+We can import directly from an xml file
+
+We can import from an XML file that specifies a database connection and a table or view to convert to XML.
+
 Make sure that you have the latest version of the mySQL ProteanCMS provider.
-
----
-
-## Adding the mySQL base provider
-
-Add the mySQL provider to the project in visual studio.
-
-Within web.config add the database provider like the example as shown below.
-```xml
-<protean>
-        <databaseProviders>
-	        <providers>
-		         <add name="MySQL" type="Protean.Providers.Database.MySQL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" />
-	        </providers>
-        </databaseProviders>
-<protean/>
-```
-
-Next you're going to want to create a new 
-
-Finally, add a reference to the new mySQL database provider to the website.
 
 ---
 
@@ -31,7 +18,9 @@ Finally, add a reference to the new mySQL database provider to the website.
 
 Within the xsl file located in the root of the project create the folder `import`.
 
-Add an xml file in the newly created import folder with a suitable name. For example, `[bulkImportName].xsl`.
+Add an xsl file in the newly created import folder with a suitable name. For example, `[bulkImportName].xsl`.
+
+That XSL file will convert the incoming XML format to the XML required for Import Objects which is a series of "xml instances" of the items needed to be saved or updated.
 
 To start the newly created file let's add the following code to file.
 ```xml
@@ -49,7 +38,34 @@ Let's add the following code to the newly created `ImportMainfest.xml` to start 
   </ImportGroup>
 </Imports>
 ```
+Next you're going to want to create a new 
 
 You're going to want to want to replace the `[BulkImportName]` fields with suitable names that relate to the type of bulk import that you're doing.  
 
-Now you're bulk import should be visible within ProteanCMS 
+Now you're bulk import should be visible within ProteanCMS going to Settings/Import Files
+
+Firstly to a trial import without saving to view the XML of the file you are importing.
+
+Then modify the XSLT to create the instances and test again until you are happy.
+
+ALWAYS specify a Foreign reference for imports so you can update them later if you need to make changes.
+
+---
+## For mySQL imports
+## Adding the mySQL base provider
+
+Finally, add a reference to the new mySQL database provider to the website.
+
+Add the mySQL provider to the project in visual studio.
+
+Within web.config add the database provider like the example as shown below.
+```xml
+<protean>
+        <databaseProviders>
+	        <providers>
+		         <add name="MySQL" type="Protean.Providers.Database.MySQL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" />
+	        </providers>
+        </databaseProviders>
+<protean/>
+```
+
