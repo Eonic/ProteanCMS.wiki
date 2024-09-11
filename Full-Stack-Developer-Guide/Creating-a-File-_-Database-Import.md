@@ -71,7 +71,29 @@ To start the newly created file let's add the following code to file.
 </xsl:template>
 
 ```
-Some of the most importance items to highlight in this example would be the `<cContentSchemaName>`, this tag will need to hold the name of the ContentType that you're going to be importing the data into.  
+Some of the most importance items to highlight in this example would be the `<cContentSchemaName>`, this tag will need to hold the name of the ContentType that you're going to be importing the data into.
+
+The content in both the `<cContentXmlBrief>` and `<cContentXmlDetail>` will also need to use the same content that is already being used in your ContentType. For example, if the ContentType includes a `<Name>` in the `<cContentXmlBrief>` and a `<Name>` and `<Body>` in the `<cContentXmlDetail>` that will also need to be reflected in the import.xsl as shown in the following example.
+
+``` XML
+<cContentXmlBrief>
+	<Content>
+	        <Name>
+		     <xsl:value-of select="Name"/>
+		</Name>
+	</Content>									
+</cContentXmlBrief>
+<cContentXmlDetail>
+	<Content>
+		<Name>
+			<xsl:value-of select="Name"/>
+		</Name>
+		<Body>
+			<xsl:copy-of select="Body"/>
+		</Body>
+	</Content>
+</cContentXmlDetail>
+```
 
 You're also going to want to create a new XML file named `ImportManifest.xml` within the import folder.
 
