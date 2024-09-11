@@ -14,7 +14,7 @@ Make sure that you have the latest version of the mySQL ProteanCMS provider.
 
 ---
 
-# Creating the Bulk Import
+# Creating the Bulk Import File
 
 Within the xsl file located in the root of the project create the folder `import`.
 
@@ -24,8 +24,54 @@ That XSL file will convert the incoming XML format to the XML required for Impor
 
 To start the newly created file let's add the following code to file.
 ```xml
+<xsl:template match="/Bible">
+	<Instances>
+		<DeleteNonEntries enabled="false">
+			<cDefiningField>cContentForiegnRef</cDefiningField>
+		</DeleteNonEntries>
+		<SkipExisting enabled="false"/>
+		<NoLocations enabled="false"/>
+		<ResetLocations enabled="true"/>
+		<xsl:for-each select="Book">
+			<instance update="relocate">
+				<tblContent>
+					<nContentKey/>
+					<nContentPrimaryId/>
+					<nVersion/>
+					<cContentForiegnRef\>
+					<cContentName\>
+					<cContentSchemaName>[ContentTypeName]</cContentSchemaName>
+					<cContentXmlBrief>
+						<Content>
+	                                                 <!-- Content Brief information goes here -->
+						</Content>									
+					</cContentXmlBrief>
+					<cContentXmlDetail>
+						<Content>
+							<!-- Content Detail information goes here -->
+						</Content>
+					</cContentXmlDetail>
+					<nAuditId/>
+					<nAuditKey/>
+					<dPublishDate/>
+					<StartDate/>
+					<dExpireDate/>
+					<dInsertDate/>
+					<nInsertDirId/>
+					<dUpdateDate/>
+					<nUpdateDirId/>
+					<nStatus>1</nStatus>
+					<cDescription/>
+				</tblContent>
+				<[Relation or Location]>
+			</instance>
+		</xsl:for-each>
+	</Instances>
+
+</xsl:template>
 
 ```
+Some of the most importance items to highlight in this example would be the `<cContentSchemaName>`, this tag will need to hold the name of the ContentType that you're going to be importing the data into.  
 
 You're also going to want to create a new XML file named `ImportManifest.xml` within the import folder.
 
