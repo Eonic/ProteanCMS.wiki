@@ -94,7 +94,8 @@ The content in both the `<cContentXmlBrief>` and `<cContentXmlDetail>` will also
 	</Content>
 </cContentXmlDetail>
 ```
-
+---
+## Creating the ImportManifest File
 You're also going to want to create a new XML file named `ImportManifest.xml` within the import folder.
 
 Let's add the following code to the newly created `ImportMainfest.xml` to start it off.
