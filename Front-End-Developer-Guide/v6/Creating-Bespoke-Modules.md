@@ -155,7 +155,6 @@ This is a template that can be created and then used again multiple times.
 You might have noticed that I have set the mode of the template in my previous example to display brief, this is a value that Protean handles. This means that the template will be used to show the data in a card format on the content detail, which is what I will go over next.
 
 The displayBrief can be used in a multitude of ways, you can use it to simply create content to be displayed and read to the user such as small articles and user profiles. However, they would be most commonly used to create link to other pages, as long as you have a relation in the .XML to another page you can utilize the parentURL to simply navigate straight to the page from from the display brief.
-
 ---
 
 ## Content Detail 
