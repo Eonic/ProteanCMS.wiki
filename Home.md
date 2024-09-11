@@ -90,7 +90,7 @@ Are you ready to go live? Get your site up and running on the web in no time!
 
 ---
 
-Are you ready to go live? Get your site up and running on the web in no time!
+Are you ready to learn more about our platform and how it works? Get started here!
 
 [User Guide](User-Guide)
 
@@ -103,7 +103,7 @@ Are you ready to go live? Get your site up and running on the web in no time!
 
 ---
 
-Are you ready to go live? Get your site up and running on the web in no time!
+Are you ready to learn some more about our themes and styles? Get started here!
 
 [Front End Developer Guide](Front-End-Developer-Guide)
 
@@ -116,7 +116,7 @@ Are you ready to go live? Get your site up and running on the web in no time!
 
 ---
 
-Are you ready to go live? Get your site up and running on the web in no time!
+Are you ready to learn some more about our Fullstack developer tools and functionality? Get started on your Protean journey here!
 
 [Full Stack Developer Guide](Full-Stack-Developer-Guide)
 
