@@ -22,5 +22,5 @@ You will need to know how to use the text editor that you've selected and edit t
 
 You will need to be able to use an FTP program to upload files and set the file permissions.
 
-You are now all set to go onto [installation](Installing-ProteanCMS)
+You are now all set to go onto [installing ProteanCMS](Installing-ProteanCMS).
 
