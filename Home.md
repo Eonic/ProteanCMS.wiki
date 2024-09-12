@@ -19,74 +19,21 @@ This documentation will help you understand the ProteanCMS platform and give you
 ## Next Steps
 Once you're ready you can begin your ProteanCMS journey now! you can continue through the guide and start the creation or migration of your new website powered by ProteanCMS.
 
----
-
-<details>
-<summary>Build a New Website</summary>
 
 ---
+### Getting Started With Protean CMS
 
-Creating a website on ProteanCMS is straightforward, familiar, and most importantly a user-friendly process. Whether you're looking to build a business website, portfolio, or blog, ProteanCSM offers a versatile platform to bring your own or a client's vision to life.
 
-[Build a New Site](https://www.proteancms.com/)
-</details>
+[ProteanCMS For Beginners](ProteanCMS-For-Beginners)
 
----
-
-<details>
-<summary>Migrate an Existing Site</summary>
+[ProteanCMS For Intermediates](ProteanCMS-For-Intermediates)
 
 ---
+### Migrating to ProteanCMS
 
 If you'd like to migrate an existing site to ProteanCMS the steps have never been easier, take a look and we can get you up and running in no time!
 
 [Migrate an Existing Site](https://www.proteancms.com/)
-
-</details>
-
----
-
-<details>
-<summary>Add Additional Users</summary>
-
----
-
-Invite developers, clients, and any other contributors to create their own user accounts on your site for easy collaboration and task delegation.
-
-[Add Additional Users](https://www.proteancms.com/)
-
-</details>
-
----
-
-<details>
-<summary>Connect or Transfer Domain</summary>
-
----
-
-If you already own a domain name with another provider, you can still use that domain with your ProteanCMS site.
-
-[Connect or Transfer a Domain](https://www.proteancms.com/)
-
-</details>
-
----
-
-<details>
-<summary>Launch</summary>
-
----
-
-Are you ready to go live? Get your site up and running on the web in no time!
-
-[Launch](https://www.proteancms.com/)
-
-</details>
-
----
-
-<details>
-<summary>User Guide</summary>
 
 ---
 
@@ -94,33 +41,18 @@ Are you ready to learn more about our platform and how it works? Get started her
 
 [User Guide](User-Guide)
 
-</details>
-
----
-
-<details>
-<summary>Front End Developer Guide</summary>
-
 ---
 
 Are you ready to learn some more about our themes and styles? Get started here!
 
 [Front End Developer Guide](Front-End-Developer-Guide)
 
-</details>
-
----
-
-<details>
-<summary>Full Stack Developer Guide</summary>
 
 ---
 
 Are you ready to learn some more about our Fullstack developer tools and functionality? Get started on your Protean journey here!
 
 [Full Stack Developer Guide](Full-Stack-Developer-Guide)
-
-</details>
 
 ---
 
