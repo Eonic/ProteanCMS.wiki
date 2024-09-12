@@ -10,8 +10,6 @@ This documentation will help you understand the ProteanCMS platform and give you
 
 ## Let's Get Started
 
-**If you're ready to sign up for a full plan**, you can explore all plan features and sign up through the page linked below!
-
 [Explore Plans and Sign Up](https://www.proteancms.com/Experts)
 
 ---
