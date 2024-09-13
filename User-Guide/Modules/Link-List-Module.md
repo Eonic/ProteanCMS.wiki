@@ -2,15 +2,36 @@
 
 The _Link List_ module allows for multiple links to be displayed on the page.
 
+## Content 
+
+![Linked List Content.png](/.attachments/Linked%20List%20Content-bddf3550-b7ba-440d-90e3-e946e85c5f66.png)
+
+---
+
 ## Title or Name
 Specify a title for this module. This is optional and can be left blank
-  
+
 ---
 
 ## Show Items
 All items on the current page will display links that have a location attributed to the current page
 Individual items specified below will allow you to create new and/or search for existing links to add to the module
+
+---
+
+## Sort By
+Sort the links alphabetically, by publish date or by page position. If page position is selected, the order buttons [5] will determine the chronology
  
+---
+
+## Order Drop Down
+Move the item to the top, up one, down one or to the bottom with these buttons
+ 
+---
+
+## Links Per Page
+If there are a large amount of links on this page, choose how many you want displayed. If you would like a few and to link to a page with more, see [13]
+
 ---
 
 ## Add New or Find Existing Link
@@ -20,11 +41,6 @@ Add a new link or search for an existing link. You can search the whole site for
 
 ## Link Title
 The name of the attributed link - the visibility of the link will be shown here; a green eye means it is live
- 
----
- 
-## Order Buttons
-Move the item to the top, up one, down one or to the bottom with these buttons
  
 ---
  
@@ -45,16 +61,6 @@ Hide the link from the live website, but Admins can still see the link on this v
  
 ## Number of Columns
 Responsively determine the amount of columns for different screen sizes
- 
----
- 
-## Links Per Page
-If there are a large amount of links on this page, choose how many you want displayed. If you would like a few and to link to a page with more, see [13]
-
----
- 
-## Sort By
-Sort the links alphabetically, by publish date or by page position. If page position is selected, the order buttons [5] will determine the chronology
  
 ---
  
