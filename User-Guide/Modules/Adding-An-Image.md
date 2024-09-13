@@ -6,15 +6,11 @@ You will see the pick image button in many places within the admin system and th
 
 ![Awaiting Images.png](/.attachments/Awaiting%20Images-27a65a07-603d-46da-9bfe-e3026553d9c8.png)
 
-Clicking on the `pick` button will open a popup containing the resource library, where you can pick one of the image already uploaded to your site or add a new one.
+Clicking on the `pick` button will open a popup containing the resource library, where you can pick one of the image already uploaded to your site or add a new one. Click the `pick image` button below the image you wish to use, and you will then see the following screen:
 
-![Image Library View.png](/.attachments/Image%20Library%20View-00a71081-8be2-4fb2-b545-bf55d59a3462.png)
+![Adding Image Imformation.png](/.attachments/Adding%20Image%20Imformation-9ac56c5f-0098-4f7a-9030-077a6bc2fbbe.png)
 
-Click the `pick image` button below the image you wish to use, and you will then see the following screen:
-
-![Image Selected.png](/.attachments/Image%20Selected-3370877d-098c-49a4-957e-769a2794e66d.png)
-
-Now that the image you have selected you can now decide where it will appear either above or below your header.
+Leave the class field as it is by default, even if it is blank. The path name  field shows the path to the image you have chosen. You can set the width and height of the image, or leave them blank (or with the default values if present) to allow the admin system to resize the image automatically. The alt description allows you to include a description of the image for the benefit of visually impaired users. If this image is purely decorative and will not aid the experience of visually impaired users, you can choose to leave this field blank.
 
 **Remember to save your changes**
 
