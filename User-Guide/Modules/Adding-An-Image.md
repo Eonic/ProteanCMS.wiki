@@ -4,6 +4,8 @@ You will see the pick image button in many places within the admin system and th
 
 ![Image Picker.png](/.attachments/Image%20Picker-4aeb0b86-8445-4d0a-b6e5-46e174abb497.png)
 
+![Awaiting Images.png](/.attachments/Awaiting%20Images-27a65a07-603d-46da-9bfe-e3026553d9c8.png)
+
 Clicking on the `pick` button will open a popup containing the resource library, where you can pick one of the image already uploaded to your site or add a new one.
 
 ![Image Library View.png](/.attachments/Image%20Library%20View-00a71081-8be2-4fb2-b545-bf55d59a3462.png)
