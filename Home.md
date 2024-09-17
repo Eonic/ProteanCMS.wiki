@@ -30,3 +30,7 @@ Are you ready to learn some more about our Fullstack developer tools and functio
 
 [Full Stack Developer Guide](Full-Stack-Developer-Guide)
 
+--- 
+
+[ProteanCMS for Beginners](ProteanCMS-For-Beginners)
+
