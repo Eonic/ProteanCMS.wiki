@@ -7,6 +7,11 @@ edge://net-internals/#hsts
 
 brave://net-internals/#hsts
 
-
 https://weblog.west-wind.com/posts/2022/Oct/24/Fix-automatic-rerouting-of-http-to-https-on-localhost-in-Web-Browsers
+
+---
+
+- [Back to Frontend Developer Guide](Front-End-Developer-Guide)
+
+---
 
