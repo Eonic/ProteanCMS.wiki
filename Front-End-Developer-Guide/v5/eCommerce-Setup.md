@@ -64,6 +64,6 @@ Create mailOrderCustomer
 - [Stripe](/Front-End-Developer-Guide/v5/eCommerce-Setup/Stripe)
 - [JudoPay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay)
 - [Inventory View](/Front-End-Developer-Guide/v5/eCommerce-Setup/Inventory-View)
-- [Back to eCommerce Setup](/Front-End-Developer-Guide/v5/eCommerce-Setup)
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
 
 ---
