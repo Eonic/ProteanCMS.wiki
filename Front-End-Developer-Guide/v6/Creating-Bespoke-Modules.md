@@ -215,3 +215,9 @@ The best way to describe the content detail would be that it is what houses the 
 ```
 
 You might also be able to catch that I'm applying the template for the `example.xsl` `displayBrief` so that they are able to be displayed on the `ContentDisplay` and repeated for the amount of data that you have.
+
+---
+
+[Back to ProteanCMS Version 6](/Front-End-Developer-Guide/v6)
+
+---
