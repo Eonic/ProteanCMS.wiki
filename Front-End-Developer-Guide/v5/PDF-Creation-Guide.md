@@ -8,3 +8,10 @@ QRCodes can be added to documents
                     'calling http://proteancms.com/QRcode/anyurlgoeshere
                     'returns qr code for http://proteancms.com/anyurlgoeshere
 
+
+---
+
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
+
