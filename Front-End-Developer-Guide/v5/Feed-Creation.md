@@ -24,3 +24,9 @@ The content items are returned for the website in the standard XML that ProteanC
 This can be XML, or CSV or even JSON but the output needs to be coded using the XSLT template.
 
 We also have rewrite rules stored in /rewriteMaps.config that give simple paths to these feeds.
+
+---
+
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
