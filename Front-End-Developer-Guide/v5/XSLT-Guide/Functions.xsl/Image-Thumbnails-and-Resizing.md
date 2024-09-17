@@ -37,3 +37,9 @@ This is in the bespoke products.xsl which sets bespoke image sizes required for 
 <xsl:template match="Content[@type='Product']" mode="getThWidth-lg">260</xsl:template>
 <xsl:template match="Content[@type='Product']" mode="getThHeight-lg">260</xsl:template>
 ```
+
+---
+
+- [Back to Functions.xsl](/Front-End-Developer-Guide/v5/XSLT-Guide/Functions.xsl)
+
+---
