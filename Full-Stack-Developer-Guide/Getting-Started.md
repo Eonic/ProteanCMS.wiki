@@ -35,3 +35,9 @@ To do this right click on the wwwroot node in the opened solution and select set
 Once it is open in a browser you will need to enter the connection details to a local MS SQL database.
 
 Once this is setup your site should be running locally when debugging in Visual Studio.
+
+---
+
+- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
+
+---
