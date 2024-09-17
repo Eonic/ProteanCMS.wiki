@@ -99,3 +99,8 @@ reValidateUser checks a password entered in a form against the password of the c
 </Content>
 ```
 
+---
+
+- [Back to xForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
+
+---
