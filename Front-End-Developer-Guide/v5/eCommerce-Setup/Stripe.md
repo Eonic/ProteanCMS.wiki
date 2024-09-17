@@ -40,3 +40,9 @@ as so....
 Goto protean admin > Ecommerce > Settings > PaymentProviders
 
 Add Stripe and complete the settings.
+
+---
+
+- [Back to eCommerce Setup](/Front-End-Developer-Guide/v5/eCommerce-Setup)
+
+---
