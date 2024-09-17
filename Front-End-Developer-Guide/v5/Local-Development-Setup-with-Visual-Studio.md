@@ -44,3 +44,9 @@ If you want to reinstall the packages to the same versions as were previously in
 Update-Package -reinstall
 You can also restrict this down to one project.
 Update-Package -reinstall -Project YourProjectName
+
+---
+
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
