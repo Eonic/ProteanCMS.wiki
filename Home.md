@@ -11,7 +11,6 @@ This documentation will help you understand the ProteanCMS platform and give you
 ## Next Steps
 Once you're ready you can begin your ProteanCMS journey now! you can continue through the guide and start the creation or migration of your new website powered by ProteanCMS.
 
-
 ---
 
 Are you ready to learn more about our platform and how it works? Get started here!
