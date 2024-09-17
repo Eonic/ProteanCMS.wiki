@@ -48,3 +48,10 @@ Sometimes, the data is stored in a Formatted Text field with xHTML,However when 
 ```
 <xsl:apply-templates select="ms:node-set($content)" mode="flattenXhtml"/>
 ```
+
+---
+
+- [Image Thumbnails and Resizing](/Front-End-Developer-Guide/v5/XSLT-Guide/Functions.xsl/Image-Thumbnails-and-Resizing)
+- [Back to XSLT Guide](/Front-End-Developer-Guide/v5/XSLT-Guide)
+
+---
