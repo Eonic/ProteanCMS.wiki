@@ -10,3 +10,9 @@ cDefinitionName - Price (The name of what we are indexing)
 cContentValueXpath - the xpath to the content we would like indexed
 bBriefNotDetail - switch for using either brief or detail XML
 nKeywordGroup - ???
+
+---
+
+- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
+
+---
