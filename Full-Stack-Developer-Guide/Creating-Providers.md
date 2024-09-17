@@ -41,6 +41,5 @@ To upload video files and stream them out as secured content managed within the 
 
 - [Filter Provider](/Full-Stack-Developer-Guide/Creating-Providers/Filter-Provider)
 
-- [Back to Creating Providers](/Full-Stack-Developer-Guide/Creating-Providers)
-
+- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
 ---
