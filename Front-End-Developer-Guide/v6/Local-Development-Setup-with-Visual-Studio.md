@@ -54,3 +54,9 @@ Build
 Commit the solution and the files.
 
 If you want to reinstall the packages to the same versions as were previously installed then you can use the -reinstall argument with Update-Package command. Update-Package -reinstall You can also restrict this down to one project. Update-Package -reinstall -Project YourProjectName
+
+---
+
+[Back to ProteanCMS Version 6](/Front-End-Developer-Guide/v6)
+
+---
