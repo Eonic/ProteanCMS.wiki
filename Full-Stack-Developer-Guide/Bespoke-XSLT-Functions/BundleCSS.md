@@ -60,4 +60,10 @@ We have a csswebclient that calls the .less file and returns the .css which we s
 
 We then save the path in the applicationvariable ready for the next page request so we don't need to repeatingly call .less
 
+---
+
+- [Back to Bespoke XSLT Functions](/Full-Stack-Developer-Guide/Bespoke-XSLT-Functions)
+
+---
+
 
