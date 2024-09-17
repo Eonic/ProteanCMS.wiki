@@ -17,3 +17,9 @@ If it does not exist create /admin/adminmenu.xml in the root folder, this will a
 If you want this to work for other content Types replace "Product" with the content name.
 
 You may want to create overiden admin xsl templates to display the content in a more bespoke fashion.
+
+---
+
+- [Back to eCommerce Setup](/Front-End-Developer-Guide/v5/eCommerce-Setup)
+
+---
