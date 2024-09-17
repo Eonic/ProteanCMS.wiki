@@ -54,3 +54,9 @@ Judopaydotnet.dll
 fluentValidation.dll
 
 These should be added to the project when building and the Protean.Providers.Payment.Judopay Project in the solutions.
+
+---
+
+- [Back to eCommerce Setup](/Front-End-Developer-Guide/v5/eCommerce-Setup)
+
+---
