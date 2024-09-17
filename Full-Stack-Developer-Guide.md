@@ -30,6 +30,6 @@
 
 - [Useful Scripts](/Full-Stack-Developer-Guide/Useful-Scripts)
 
-- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
+- [Back to Home](/Home)
 
 ---
