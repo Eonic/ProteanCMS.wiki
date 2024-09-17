@@ -17,3 +17,9 @@ Restart the browser.
 
 
 If it isn't working, try it without the local. at the start. IIS resets and closing and reopening browser can help
+
+---
+
+[Back to ProteanCMS Version 6](/Front-End-Developer-Guide/v6)
+
+---
