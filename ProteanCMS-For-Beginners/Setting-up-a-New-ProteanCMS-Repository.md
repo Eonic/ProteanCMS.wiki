@@ -60,3 +60,7 @@
    - Your setup is now complete and you're ready for your first commit!
 
 ---
+
+- [Back to ProteanCMS for Beginners](ProteanCMS-for-Beginners)
+
+---
