@@ -11,3 +11,9 @@ Note: make sure bfg jar file and batch file should be at same level in folder st
 
 reference for bfg
 https://rtyley.github.io/bfg-repo-cleaner/
+
+---
+
+- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
+
+---
