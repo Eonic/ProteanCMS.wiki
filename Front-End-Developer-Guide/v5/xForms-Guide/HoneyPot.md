@@ -18,3 +18,9 @@ Add the following to Binds at the end
 Then add the following to controls at the beginning
 
 `<input bind="UserEmail" class="jsHide" />`
+
+---
+
+- [Back to xForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
+
+---
