@@ -18,3 +18,9 @@ where cContactCountry = 'uk'
 and  nContactDirId <> 0 
 and  nContactCartId = 0 
 ```
+
+---
+
+- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
+
+---
