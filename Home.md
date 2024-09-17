@@ -38,4 +38,4 @@ Are you ready to learn some more about our Fullstack developer tools and functio
 
 ## Protean CMS Overview Video
 
-[![ProteanCMS Introduction Video](https://img.youtube.com/vi/dvvixh9kD-c/0.jpg)](https://www.youtube.com/watch?v=dvvixh9kD-c)
+[![ProteanCMS Introduction Video](https://img.youtube.com/vi/dvvixh9kD-c/0.jpg)](https://www.youtube.com/embed?v=dvvixh9kD-c)
