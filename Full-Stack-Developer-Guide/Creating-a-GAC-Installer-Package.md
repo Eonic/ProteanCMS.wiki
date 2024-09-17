@@ -62,3 +62,9 @@ Run on Server
 Check the version of newtonsoft in the machine .config is 8.0.0.0
 
 Recently needed to copy up ProteanCMS files
+
+---
+
+- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
+
+---
