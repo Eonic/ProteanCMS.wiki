@@ -19,3 +19,9 @@ It is recommended that you install ProteanMasterTheme before following this docu
 To change the theme settings you will need to open your web site in Visual Studio. Look at the themes folder called “ewThemes”.
 
 We have a default theme specifically for this purpose that has all of the core functionality in place called “ProteanMasterTheme”.
+
+---
+
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
