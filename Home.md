@@ -2,36 +2,15 @@ Welcome to ProteanCMS!
 
 ProteanCMS is an extremely robust and flexible platform. Every aspect can be themed using XSLT, with a large range of content types Modules available out of the box, and several high quality themes ready to go. New Modules can easily be created using xForms and XSLT and .Net assemblies.
 
-We Support online help and documentation, forum, Training Courses Available, Telephone Support (Uk Buisness hours) and much more.
+We Support online help and documentation, forum, Telephone Support (Uk Buisness hours) and much more.
 
 This documentation will help you understand the ProteanCMS platform and give you the necessary steps to launch a website.
-
----
-
-## Let's Get Started
-
-[Explore Plans and Sign Up](https://www.proteancms.com/Experts)
 
 ---
 
 ## Next Steps
 Once you're ready you can begin your ProteanCMS journey now! you can continue through the guide and start the creation or migration of your new website powered by ProteanCMS.
 
-
----
-### Getting Started With Protean CMS
-
-
-[ProteanCMS For Beginners](ProteanCMS-For-Beginners)
-
-[ProteanCMS For Intermediates](ProteanCMS-For-Intermediates)
-
----
-### Migrating to ProteanCMS
-
-If you'd like to migrate an existing site to ProteanCMS the steps have never been easier, take a look and we can get you up and running in no time!
-
-[Migrate an Existing Site](https://www.proteancms.com/)
 
 ---
 
@@ -52,10 +31,3 @@ Are you ready to learn some more about our Fullstack developer tools and functio
 
 [Full Stack Developer Guide](Full-Stack-Developer-Guide)
 
----
-
-Ready to get started on ProteanCMS?
-
-[Get Started](https://www.proteancms.com/)
-
-This is work in progress at the moment
