@@ -9,3 +9,9 @@
 
      --
 
+---
+
+- [Back to Bespoke XSLT Functions](/Full-Stack-Developer-Guide/Bespoke-XSLT-Functions)
+
+---
+
