@@ -11,7 +11,7 @@ https://weblog.west-wind.com/posts/2022/Oct/24/Fix-automatic-rerouting-of-http-t
 
 ---
 
-- [Back to Frontend Developer Guide](Front-End-Developer-Guide)
+- [Back to Frontend Developer Guide](/Front-End-Developer-Guide)
 
 ---
 
