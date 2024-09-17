@@ -57,3 +57,13 @@ Form for a buy button
 
 Create mailOrderMerchant
 Create mailOrderCustomer
+
+---
+
+- [Change Currency](/Front-End-Developer-Guide/v5/eCommerce-Setup/Change-Currency)
+- [Stripe](/Front-End-Developer-Guide/v5/eCommerce-Setup/Stripe)
+- [JudoPay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay)
+- [Inventory View](/Front-End-Developer-Guide/v5/eCommerce-Setup/Inventory-View)
+- [Back to eCommerce Setup](/Front-End-Developer-Guide/v5/eCommerce-Setup)
+
+---
