@@ -16,3 +16,9 @@ To upgrade the database for your site, follow these steps:
 
 3. **Perform the Upgrade:**
    - Select the `Upgrade Database` option to begin the process.
+
+---
+
+- [Back to Home](/Home)
+
+---
