@@ -25,3 +25,9 @@ After that you need to upload images for google payment where gpay button and po
 After uploading images we need to submit API to google for validation , it took **1 to 3 working days** to validate. It will approve/reject and notify on the google account which is used for registration.
 
 So once you are get approval, we all setup to integrating googlepay in website.
+
+---
+
+- [Back to Google Pay Functionality Using Judo Pay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/Google-Pay-Functionality-using-Judopay)
+
+---
