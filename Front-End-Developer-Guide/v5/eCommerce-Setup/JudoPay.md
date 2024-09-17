@@ -57,6 +57,8 @@ These should be added to the project when building and the Protean.Providers.Pay
 
 ---
 
+- [ApplePay Using JudoPay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/ApplePay-using-Judopay)
+- [Google Pay Functionality using Judopay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/Google-Pay-Functionality-using-Judopay)
 - [Back to eCommerce Setup](/Front-End-Developer-Guide/v5/eCommerce-Setup)
 
 ---
