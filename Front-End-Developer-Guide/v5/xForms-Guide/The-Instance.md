@@ -52,3 +52,9 @@ Please note tags that end with /> are self-closing.
 	</tblContent>
 </instance>
 ```
+
+---
+
+- [Back to xForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
+
+---
