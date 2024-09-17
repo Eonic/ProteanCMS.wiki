@@ -24,3 +24,10 @@ cons - will not benefit from new modules css being added.
 If you are only making minor changes you can do it in the theme but be aware there might be breaking changes to the common CSS at a later stage as the common CSS gets more polished. (Consider if your local change is a fix which would be better globally for all sites)
 
 If you do want to make substantial changes to the ptn/modules consider creating a new version and deprecating the old. ???
+
+
+---
+
+[Back to ProteanCMS Version 6](/Front-End-Developer-Guide/v6)
+
+---
