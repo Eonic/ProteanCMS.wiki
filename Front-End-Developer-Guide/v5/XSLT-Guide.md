@@ -17,3 +17,14 @@ If you are not familiar with XSLT Microsoft provide an excellent developers refe
 
 **[Microsoft XSLT Reference.](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/ms256069(v=vs.100))**
 
+---
+
+- [Turn On Compiled Transformed](/Front-End-Developer-Guide/v5/XSLT-Guide/Turn-On-Compiled-Transform)
+- [XSLT File Structure](/Front-End-Developer-Guide/v5/XSLT-Guide/XSLT-File-Structure)
+- [Product.xsl](/Front-End-Developer-Guide/v5/XSLT-Guide/Product.xsl)
+- [Functions.xsl](/Front-End-Developer-Guide/v5/XSLT-Guide/Functions.xsl)
+- [xForm Templates](/Front-End-Developer-Guide/v5/XSLT-Guide/xForm-Templates)
+- [Protean Master Theme](/Front-End-Developer-Guide/v5/XSLT-Guide/ProteanMasterTheme)
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
