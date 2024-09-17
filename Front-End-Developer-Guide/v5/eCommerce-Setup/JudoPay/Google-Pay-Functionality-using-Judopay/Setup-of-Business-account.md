@@ -16,10 +16,14 @@ https://support.google.com/pay/business/answer/7684271?hl=en
 
 Sign up for Google Pay for Business.
 
-![image.png](/.attachments/image-aef5eb49-2807-41a7-a34f-01fa42a0f89c.png)
-
 You will get MerchantID to proceed further (which is crossed in above image in red color. Its alphanumeric code).
 
 Save Business Profile with bank details and follow the steps accordingly.
 
 After adding business profile, need to submit details to google for validating account.
+
+---
+
+- [Back to Google Pay Functionality Using Judo Pay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/Google-Pay-Functionality-using-Judopay)
+
+---
