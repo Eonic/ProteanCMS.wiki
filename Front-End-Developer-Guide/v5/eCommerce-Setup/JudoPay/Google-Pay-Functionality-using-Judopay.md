@@ -26,4 +26,12 @@ Once settings has been done and user will see a button render on the screen as b
 Clicking on it , it will open a screen for entering card details and processing the transaction accordingly.
 
 *Remember to test you need to run application in https protocol
+
+---
+
+- [Setup & Validating Google Pay API](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/Google-Pay-Functionality-using-Judopay/Setup-&-Validating-Google-Pay-API)
+- [Setup of Business account](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/Google-Pay-Functionality-using-Judopay/Setup-of-Business-account)
+- [Back to JudoPay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay)
+
+---
    
