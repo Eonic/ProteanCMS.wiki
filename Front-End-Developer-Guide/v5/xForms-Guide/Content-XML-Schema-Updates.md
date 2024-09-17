@@ -13,3 +13,9 @@ These are ones created in the past to upgrade earlier versions of ProteanCMS.
 Select the content Type, select the Xslt file
 
 first test using Show Xml which will display the first 50 records before and after the XSLT transform, if you are happy with this do again with the Save Changes option selected.
+
+---
+
+- [Back to xForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
+
+---
