@@ -17,9 +17,9 @@ HTML5 / CSS3 / .Less / Jquery / Bootstrap3 / XSLT / GIT / Visual Studio / MSSQL 
 
 ---
 
-- [HSTS Errors](HSTS-errors)
-- [ProteanCms Version 6](v6)
-- [ProeanCMS Version 5](v5)
-- [Back to Home](Home)
+- [HSTS Errors](/Front-End-Developer-Guide/HSTS-errors)
+- [ProteanCms Version 6](/Front-End-Developer-Guide/v6)
+- [ProeanCMS Version 5](/Front-End-Developer-Guide/v5)
+- [Back to Home](/Home)
 
 ---
