@@ -137,4 +137,6 @@ Within web.config add the database provider like the example as shown below.
         </databaseProviders>
 <protean/>
 ```
-
+---
+- [Back to Full Stack Developer Guide](/Full-Stack-Developer-Guide)
+---
