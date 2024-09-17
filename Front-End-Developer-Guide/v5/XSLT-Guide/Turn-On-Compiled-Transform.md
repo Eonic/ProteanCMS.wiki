@@ -38,3 +38,9 @@ To recompile follow these steps:
 
 
 To recompile locally whilst testing you can use /?recompile=true however this will revert to the original XSLT when the app pool is reset so do not use this on live.
+
+---
+
+- [Back to XSLT Guide](/Front-End-Developer-Guide/v5/XSLT-Guide)
+
+---
