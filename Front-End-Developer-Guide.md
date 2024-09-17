@@ -17,21 +17,9 @@ HTML5 / CSS3 / .Less / Jquery / Bootstrap3 / XSLT / GIT / Visual Studio / MSSQL 
 
 ---
 
-## Navigation 
+- [HSTS Errors](HSTS-errors)
+- [ProteanCms Version 6](v6)
+- [ProeanCMS Version 5](v5)
+- [Back to Home](Home)
 
 ---
-
-### Getting Started
-- [Installing ProteanCMS](Installing-ProteanCMS)
-
-- [Setting up a new website in ProteanCMS](Setting-up-a-new-website-in-ProteanCMS)
-
-- [Developing Themes](Developing-Themes)
-
-
-### Development Guides
-- [XSLT Guide](XSLT-Guide)
-
-- [xForms Guide](xForms-Guide)
-
-- [Setting up eCommerce](eCommerce-Setup)
