@@ -15,6 +15,8 @@ To provide a workflow to easily change the membership level of a user.
 
 3. Finally We copy in the RegradeAlert.xsl from common/xsl/email to a local folder and modify the style of this email appropriately.
 
+---
+
 - [Back to Membership Setup](/Front-End-Developer-Guide/v5/Membership-Setup)
 
 ---
