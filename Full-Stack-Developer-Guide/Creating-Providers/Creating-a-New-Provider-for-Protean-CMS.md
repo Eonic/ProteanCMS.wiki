@@ -57,4 +57,8 @@ Next, underneath the 'protean' tag your going to want to add the name of your pr
 
 Congratulations, your have now successfully created a new provider and added it to your project!
 
+---
 
+- [Back to Creating Providers](/Full-Stack-Developer-Guide/Creating-Providers)
+
+---
