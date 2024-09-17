@@ -13,7 +13,10 @@ To provide a workflow to easily change the membership level of a user.
 
 2. Now we copy in the regradeUser.xml xform from common/xforms/directory to the local folder and make the appropriate changes to show the user details required here. This is where you can also add the default messages to be sent. Where the id of the message is passed from the buttons above.
 
-3. Finally We copy in the RegradeAlert.xsl from common/xsl/email to a local folder and modify the style of this email appropreately.
+3. Finally We copy in the RegradeAlert.xsl from common/xsl/email to a local folder and modify the style of this email appropriately.
 
+- [Back to Membership Setup](/Front-End-Developer-Guide/v5/Membership-Setup)
+
+---
 
 
