@@ -30,5 +30,9 @@ Copy (Don't Map) the ewThemes directory to the wwwroot directory (and fix refere
 
 Log in to eonicweb with the username 'admin' and password 'buster'.  If login succeds the installation has been completed successfully.
 
+---
 
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
 
