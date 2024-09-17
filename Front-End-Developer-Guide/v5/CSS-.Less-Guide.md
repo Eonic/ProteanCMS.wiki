@@ -28,3 +28,9 @@ This contains all the references to the Bootstrap files and any bespoke .less re
 
 Is a copy of the bootstrap variables file to allow us to have theme settings for this theme.
 
+---
+
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
+
