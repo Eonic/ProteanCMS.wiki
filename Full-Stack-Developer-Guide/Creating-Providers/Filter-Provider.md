@@ -12,6 +12,13 @@
 | Weight|IntotheBlue	| Product	 | spGetAllOccasions| weight |  (Content/Restrictions/@minWeight)[1]|
 
 
+---
+
+- [Back to Creating Providers](/Full-Stack-Developer-Guide/Creating-Providers)
+
+---
+
+
 
 
  
