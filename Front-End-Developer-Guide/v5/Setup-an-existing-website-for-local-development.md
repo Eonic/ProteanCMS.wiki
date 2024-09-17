@@ -21,3 +21,9 @@ Edit your hosts file (C:\Windows\system32\drivers\etc\hosts) in Notepad or simil
 Or download and use the Host File Editor software to do this.
 
 Once this is done you should be able to open the website solution in Visual studio (Admin Mode) and debug.
+
+---
+
+- [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
+
+---
