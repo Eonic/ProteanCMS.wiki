@@ -17,9 +17,6 @@ Need to select gateway type from dropdown option. As we are integrating from Jud
 
 https://developers.google.com/pay/api/web/guides/test-and-deploy/request-prod-access
 
-
-![image.png](/.attachments/image-eabddb8a-21e3-4505-a50c-a3e67957e214.png)
-
 After that you need to upload images for google payment where gpay button and position going to come like on product page, pre purchase screen, receipt page, payment confirmation and google payment process.
 
 After uploading images we need to submit API to google for validation , it took **1 to 3 working days** to validate. It will approve/reject and notify on the google account which is used for registration.
