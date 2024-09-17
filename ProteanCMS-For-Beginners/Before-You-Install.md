@@ -9,7 +9,7 @@ Before installing ProteanCMS, you will need to check that... `TO DO`
 - Item 3
 - Item 4
 
-For a list of detailed requirements for your web host please refer to the [official requirements page]() and the [server requirement page]()
+For a list of detailed requirements for your web host please refer to the official requirements page and the server requirement page.
 
 ## Requirements on Local
 
@@ -22,5 +22,11 @@ You will need to know how to use the text editor that you've selected and edit t
 
 You will need to be able to use an FTP program to upload files and set the file permissions.
 
-You are now all set to go onto [installing ProteanCMS](Installing-ProteanCMS).
+You are now all set to go onto installing ProteanCMS.
+
+---
+
+- [Back to ProteanCMS for Beginners](ProteanCMS-for-Beginners)
+
+---
 
