@@ -53,8 +53,6 @@ And you will able to process order through it.
 
 ---
 
-- [Setup & Validating Google Pay API](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/Google-Pay-Functionality-using-Judopay/Setup-&-Validating-Google-Pay-API)
-- [Setup of Business account](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay/Google-Pay-Functionality-using-Judopay/Setup-of-Business-account)
 - [Back to JudoPay](/Front-End-Developer-Guide/v5/eCommerce-Setup/JudoPay)
 
 ---
