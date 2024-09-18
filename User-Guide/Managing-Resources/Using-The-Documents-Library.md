@@ -16,11 +16,6 @@ If you are using a file structure for your documents remember to add this into t
 
 ---
 
-##Navigation
-
----
-
-###Back to Managing Resources
-[Here](Managing-Resources)
+- [Back to Managing Resources](/User-Guide/Managing-Resources)
 
 ---
