@@ -8,11 +8,6 @@ A list of all the content matching your search will now be displayed. Tick the b
 
 ---
 
-## Navigation
-
----
-
-### Back to Content
-[Here](Content)
+- [Back to Content](/User-Guide/Content)
 
 ---
