@@ -37,11 +37,6 @@ From left to right, the bottom icons move the module within the column: to the t
 
 ---
 
-## Navigation
-
----
-
-### Back to By Page
-[Here](By-Page)
+- [Back to By Page](/User-Guide/By-Page)
 
 ---
