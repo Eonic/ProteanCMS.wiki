@@ -6,11 +6,6 @@ If you have the option to un-relate  or remove relationship  for a piece of cont
 
 ---
 
-## Navigation
-
----
-
-### Back to Content
-[Here](Content)
+- [Back to Content](/User-Guide/Content)
 
 ---
