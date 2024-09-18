@@ -6,11 +6,6 @@ You can either specify entire groups / roles or individual users.
 
 ---
 
-## Navigation
-
----
-
-### Back to By Page
-[Here](By-Page)
+- [Back to By Page](/User-Guide/By-Page)
 
 ---
