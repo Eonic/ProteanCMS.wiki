@@ -45,4 +45,10 @@ Once you have added the required details click OK and then on Save Text  at the 
 
 **If linking to an email**  simply copy the email address you want to link to and paste it into the Url  field. A pop-up will appear and ask if you would like to add the mailto prefix - click OK
 
-**If linking to a document**  go to the resource library  and find the document that you want to link to. Copy the file name (highlight and Ctrl+C) including the file extension (eg .docx or .pdf). You then need to type the folder path into the Url field, starting with /docs . So if you are linking to a file in the main documents folder, you would type something like /docs/example-doc.pdf. If you are linking to a file which has been added to a folder within the document library, would would need to put the folder name too, eg /docs/my-folder/example-doc.pdf.   
+**If linking to a document**  go to the resource library  and find the document that you want to link to. Copy the file name (highlight and Ctrl+C) including the file extension (eg .docx or .pdf). You then need to type the folder path into the Url field, starting with /docs . So if you are linking to a file in the main documents folder, you would type something like /docs/example-doc.pdf. If you are linking to a file which has been added to a folder within the document library, would would need to put the folder name too, eg /docs/my-folder/example-doc.pdf.  
+
+---
+
+- [Back to Modules](/User-Guide/Modules)
+
+--- 
