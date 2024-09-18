@@ -2,46 +2,13 @@
 
 ---
 
-## Navigation
-
----
-
-### Using Images
-[Here](Using-Images)
-
----
-
-### Move Content
-[Here](Move-Content)
-
----
-
-### Locate Content
-[Here](Locate-Content)
-
----
-
-### Copy Content
-[Here](Copy-Content)
-
----
-
-### Delete Content
-[Here](Delete-Content)
-
----
-
-### Relate Search
-[Here](Relate-Search)
-
----
-
-### Locate Search
-[Here](Locate-Search)
-
----
-
-### Back to User Guide
-[Here](User-Guide)
+- [Locate Search](/User-Guide/Content/Locate-Search)
+- [Relate Search](/User-Guide/Content/Relate-Search)
+- [Delete Content](/User-Guide/Content/Delete-Content)
+- [Copy Content](/User-Guide/Content/Copy-Content)
+- [Locate Content](/User-Guide/Content/Locate-Content)
+- [Move Content](/User-Guide/Content/Move-Content)
+- [Using Images](/User-Guide/Content/Using-Images)
+- [Back to User Guide](/User-Guide)
 
 ---
