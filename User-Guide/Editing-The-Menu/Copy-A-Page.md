@@ -1,4 +1,4 @@
-#Copy a Page
+# Copy a Page
 
 _This page and all its descendants  will copy the page you have chosen, and any sub pages it has._
 
