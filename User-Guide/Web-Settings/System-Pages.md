@@ -12,11 +12,6 @@ System pages get shown to users in certain situations.
 
 ---
 
-## Navigation
-
----
-
-### Back to Web Settings
-[Here](Web-Settings)
+- [Back to User Guide](/User-Guide)
 
 ---
