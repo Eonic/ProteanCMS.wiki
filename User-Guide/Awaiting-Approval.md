@@ -10,11 +10,8 @@ Note: this does not track the location of the content or any changes to related 
 
 ---
 
-## Navigation
+- [User Guide](/User-Guide)
 
 ---
 
-### Back to User Guide
-[Here](User-Guide)
 
----
