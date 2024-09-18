@@ -61,3 +61,7 @@ This setting allows you to change the amount that the map is zoomed in when it i
 You can add multiple pins to the same Google Maps Module here.
 
 ---
+
+- [Back to Modules](/User-Guide/Modules)
+
+---
