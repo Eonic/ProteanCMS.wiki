@@ -1,10 +1,7 @@
----
-
-## Navigation
+# Google Analytics
 
 ---
 
-### Back to Web Performance Management
-[Here](Web-Performance-Management)
+- [Back to Web Performance Management](/User-Guide/Web-Performance-Management)
 
 ---
