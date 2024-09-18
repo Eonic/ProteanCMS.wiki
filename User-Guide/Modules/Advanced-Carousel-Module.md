@@ -13,3 +13,9 @@ To add a new slide click `+ Add New`
 Below the Content heading is the input fields for the module i.e time between slides, load options Navigation Options Navigation Pip Options etc,
 
 To save the changes click the `Save Advanced Carousel Module` at bottom of the page
+
+---
+
+- [Back to Modules](/User-Guide/Modules)
+
+---
