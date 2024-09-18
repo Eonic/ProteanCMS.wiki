@@ -7,11 +7,6 @@ A member must be part of a role or group in order to edit their permissions. Fin
 
 ---
 
-## Navigation
-
----
-
-### Back to By Page
-[Here](By-Page)
+- [Back to By Page](/User-Guide/By-Page)
 
 ---
