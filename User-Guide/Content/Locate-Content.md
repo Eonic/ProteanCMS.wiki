@@ -8,11 +8,6 @@ Click the tick box next to every page on which this content should be displayed.
 
 ---
 
-## Navigation
-
----
-
-### Back to Content
-[Here](Content)
+- [Back to Content](/User-Guide/Content)
 
 ---
