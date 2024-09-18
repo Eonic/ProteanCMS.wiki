@@ -6,11 +6,6 @@ Please [contact support](mailto:support@eonic.co.uk) for more information.
 
 ---
 
-## Navigation
-
----
-
-### Back to Web Settings
-[Here](Web-Settings)
+- [Back to User Guide](/User-Guide)
 
 ---
