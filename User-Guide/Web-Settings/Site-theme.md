@@ -6,11 +6,6 @@ Only do this if your site is configured to allow new themes to be selected as yo
 
 ---
 
-## Navigation
-
----
-
-### Back to Web Settings
-[Here](Web-Settings)
+- [Back to User Guide](/User-Guide)
 
 ---
