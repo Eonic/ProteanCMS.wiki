@@ -18,11 +18,6 @@ The remaining options are standard page settings which you can read more about o
 
 ---
 
-##Navigation
-
----
-
-###Back to Editing The Menu
-[Here](Editing-The-Menu)
+- [Editing The Menu](/User-Guide/Editing-The-Menu)
 
 ---
