@@ -16,10 +16,10 @@ You will now be taken to the dashboard of your website.
 
 Once logged in you can create another user account if needed as showed in the following section Let's create a user account.
 
-## Navigation
+# Contact Form
 
 ---
-### Back To Getting Started
-[Here](Getting-Started)
+
+- [Back to Getting Started](/User-Guide/Getting-Started)
 
 ---
