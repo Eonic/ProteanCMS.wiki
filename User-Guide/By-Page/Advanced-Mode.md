@@ -7,11 +7,7 @@ To edit a piece of content, scroll to the relevant content type, expand that sec
 You can also move, copy, hide and add new pieces of content here. Read more about using edit buttons.
 
 ---
-## Navigation 
 
----
-
-### Back to By Page
-[Here](By-Page)
+- [Back to By Page](/User-Guide/By-Page)
 
 ---
