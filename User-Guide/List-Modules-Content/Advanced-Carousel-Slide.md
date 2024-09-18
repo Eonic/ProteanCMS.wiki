@@ -83,3 +83,9 @@ You will notice that the bottom half of the form is always the same below is a b
 
 **Animation Exit Easing** - The Easing Art how the caption is moved out from the slide.
 
+---
+
+- [Back to List Modules Content](/User-Guide/List-Modules-Content)
+
+---
+
