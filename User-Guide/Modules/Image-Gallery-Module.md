@@ -44,4 +44,9 @@ Either sort the images alphabetically, by publish date or page position. When pa
 ## Add Articles To a Carousel
 Only have one row that can be scrolled through or have multiple rows with all the images displayed at one time
 
+
+---
+
+- [Back to Modules](/User-Guide/Modules)
+
 ---
