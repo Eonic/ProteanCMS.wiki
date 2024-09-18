@@ -18,10 +18,6 @@ To create additional changes to the page layout, you can add column layout modul
 
 ---
 
-## Navigation
-
----
-### Back to By Page
-[Here](By-Page)
+- [Back to By Page](/User-Guide/By-Page)
 
 ---
