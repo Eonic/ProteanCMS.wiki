@@ -34,7 +34,11 @@ Responsively determine the amount of columns for different screen sizes
 
 ## Articles Per Page
 If there are a large amount of articles on this page, choose how many you want displayed. If you would like a few and to link to a page with more, see [14]
- 
+
+---
+
+- [Back to Modules](/User-Guide/Modules)
+
 ---
 
 ## Sort By
