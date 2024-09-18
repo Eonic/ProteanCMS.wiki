@@ -5,7 +5,6 @@ For details of the options within page settings, go to Creating a New Page.
 
 ---
 
-## Navigation
-[Here](By-Page)
+- [Back to By Page](/User-Guide/By-Page)
 
 ---
