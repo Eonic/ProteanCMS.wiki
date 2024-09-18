@@ -8,11 +8,6 @@ For more help, [contact support](mailto:eonic:support.co.uk) .
 
 ---
 
-## Navigation
-
----
-
-### Back to Site Settings
-[Here](Site-Settings)
+- [Back to Site Settings](/User-Guide/Web-Settings/Site-Settings)
 
 ---
