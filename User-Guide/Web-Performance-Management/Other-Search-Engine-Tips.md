@@ -1,6 +1,4 @@
----
-
-## Navigation
+# Other Search engine Tips
 
 ---
 
