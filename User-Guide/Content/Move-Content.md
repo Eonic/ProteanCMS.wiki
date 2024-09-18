@@ -4,11 +4,6 @@ Click the settings (denoted by cog icon) or edit button (denoted by a pencil ico
 
 ---
 
-## Navigation
-
----
-
-### Back to Content
-[Here](Content)
+- [Back to Content](/User-Guide/Content)
 
 ---
