@@ -26,11 +26,6 @@ The Description text-area allows you to add a description for the page which wil
 
 ---
 
-##Navigation
-
----
-
-###Back to Editing The Menu
-[Here](Editing-The-Menu)
+- [Editing The Menu](/User-Guide/Editing-The-Menu)
 
 ---
