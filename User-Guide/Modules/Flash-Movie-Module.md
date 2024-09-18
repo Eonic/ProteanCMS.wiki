@@ -8,4 +8,10 @@ Pick which video you want to use by clicking on the Pick Button and browsing for
 
 You must specify what the height and width of the video are in the appropriate fields.
 
+---
+
+- [Back to Modules](/User-Guide/Modules)
+
+---
+
 
