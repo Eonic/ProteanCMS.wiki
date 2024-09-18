@@ -57,182 +57,42 @@ You may have products, membership, ecommerce or other bespoke modules below here
 
 ---
 
-## Navigation
-
----
-
-### Formatted Text Module
-[Here](Formatted-Text-Module)
-
----
-
-### Adding An Image
-[Here](Adding-An-Image)
-
----
-
-### Adding Links
-[Here](Adding-links)
-
----
-
-### Image Module
-[Here](Image-module)
-
----
-
-### Flash Movie Module
-[Here](Flash-Movie-Module)
-
----
-
-### Google Map Module
-[Here](Google-Map-Module)
-
----
-
-### Email Form Module
-[Here](Email-Form-Module)
-
----
-
-### xForm Module
-[Here](xForm-Module)
-
----
-
-### Formatted Code Module
-[Here](Formatted-Code-Module)
-
----
-
-### Image Fader Module
-[Here](Image-Fader-Module)
-
----
-
-### News-Articles-Module
-[Here](News-Article-Module)
-
----
-
-### Event List Module
-[Here](Event-List-Module)
-
----
-
-### Product List Module
-[Here](Product-List-Module)
-
----
-
-### Product Gallery Module
-[Here](Product-Gallery-Module)
-
----
-
-### Contact List Module
-[Here](Contact-List-Module)
-
----
-
-### Document List Module
-[Here](Document-List-Module)
-
----
-
-### Link List Module
-[Here](Link-List-Module)
-
----
-
-### Link List Grid Module
-[Here](Link-List-Grid-Module)
-
----
-
-### Image Gallery Module
-[Here](Image-Gallery-Module)
-
----
-
-### Vacancies List Module
-[Here](Vacancies-List-Module)
-
----
-
-### Testimonials List Module
-[Here](Testimonials-List-Module)
-
----
-
-### Video List Module
-[Here](Video-List-Module)
-
----
-
-### Poll Module
-[Here](Poll-Module)
-
----
-
-### Feeds List Module
-[Here](Feeds-List-Module)
-
----
-
-### FAQ List Module
-[Here](FAQ-List-Module)
-
----
-
-### Recipe List Module
-[Here](Recipe-List-Module)
-
----
-
-### Recipe Grid Module
-[Here](Recipe-Grid-Module)
-
----
-
-### Sub Page Listing Module
-[Here](Sub-Page-Listing-Module)
-
----
-
-### Sub Page Grid Module
-[Here](Sub-Page-Grid-Module)
-
----
-
-### Sub Page Menu Module
-[Here](Sub-Page-Menu-Module)
-
----
-
-### Site Map Module
-[Here](Site-Map-Module)
-
----
-
-### Social Bookmarks Module
-[Here](Social-Bookmarks-Module)
-
----
-
-### Advanced Carousel Module
-[Here](Advanced-Carousel-Module)
-
----
-
-### Subscriptions Module
-[Here](Subscriptions-Module)
-
----
-
-### Background Carousel Module
-[Here](Background-Carousel-Module)
+- [Vacancies List Module](/User-Guide/Modules/Vacancies-List-Module)
+- [Background Carousel Module](/User-Guide/Modules/Background-Carousel-Module)
+- [Subscriptions Module](/User-Guide/Modules/Subscriptions-Module)
+- [Advanced Carousel Module](/User-Guide/Modules/Advanced-Carousel-Module)
+- [Social Bookmarks Module](/User-Guide/Modules/Social-Bookmarks-Module)
+- [Site Map Module](/User-Guide/Modules/Site-Map-Module)
+- [Sub Page Menu Module](/User-Guide/Modules/Sub-Page-Menu-Module)
+- [Sub Page Grid Module](/User-Guide/Modules/Sub-Page-Grid-Module)
+- [Sub Page Listing Module](/User-Guide/Modules/Sub-Page-Listing-Module)
+- [Recipe Grid Module](/User-Guide/Modules/Recipe-Grid-Module)
+- [Recipe List module](/User-Guide/Modules/Recipe-List-module)
+- [FAQ List Module](/User-Guide/Modules/FAQ-List-Module)
+- [Feeds List Module](/User-Guide/Modules/Feeds-List-Module)
+- [Poll Module](/User-Guide/Modules/Poll-Module)
+- [Video List Module](/User-Guide/Modules/Video-List-Module)
+- [Testimonials List Module](/User-Guide/Modules/Testimonials-List-Module)
+- [Image Gallery Module](/User-Guide/Modules/Image-Gallery-Module)
+- [Link List Grid Module](/User-Guide/Modules/Link-List-Grid-Module)
+- [Link List Module](/User-Guide/Modules/Link-List-Module)
+- [Document List Module](/User-Guide/Modules/Document-List-Module)
+- [Contact List Module](/User-Guide/Modules/Contact-List-Module)
+- [Product Gallery Module](/User-Guide/Modules/Product-Gallery-Module)
+- [Product List Module](/User-Guide/Modules/Product-List-Module)
+- [Content List Modules](/User-Guide/Modules/Content-List-Modules)
+- [News Articles Module](/User-Guide/Modules/News-Articles-Module)
+- [Image Fader Module](/User-Guide/Modules/Image-Fader-Module)
+- [Formatted Code Module](/User-Guide/Modules/Formatted-Code-Module)
+- [xForm Module](/User-Guide/Modules/xForm-Module)
+- [Email Module](/User-Guide/Modules/Email-Module)
+- [Google Maps Module](/User-Guide/Modules/Google-Maps-Module)
+- [Flash Movie Module](/User-Guide/Modules/Flash-Movie-Module)
+- [Image Module](/User-Guide/Modules/Image-Module)
+- [Adding Links](/User-Guide/Modules/Adding-Links)
+- [Adding An Image](/User-Guide/Modules/Adding-An-Image)
+- [Formatted Text Module](/User-Guide/Modules/Formatted-Text-Module)
+- [Back to User Guide](/User-Guide)
 
 ---
 
