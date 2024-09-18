@@ -6,11 +6,6 @@ The page you have chosen to move will say "Moving..." next to it.
 
 ---
 
-##Navigation
-
----
-
-###Back to Editing The Menu
-[Here](Editing-The-Menu)
+- [Editing The Menu](/User-Guide/Editing-The-Menu)
 
 ---
