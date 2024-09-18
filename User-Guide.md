@@ -1,6 +1,5 @@
 #User Guide
 
-## Navigation
 
 ---
 
