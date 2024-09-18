@@ -201,3 +201,9 @@ To link a document, upload your document to the Resource Library and take a note
 
 ## Resource Library
 Add an image in from the resource library. You can determine the width and height here or highlight an image once added: resizing using the corners of the image
+
+---
+
+- [Back to Modules](/User-Guide/Modules)
+
+---
