@@ -4,7 +4,7 @@ _This page and all its descendants  will copy the page you have chosen, and any 
 
 _This page only will only copy the page selected_
 
-#Page Content
+# Page Content
 
 Create empty pages will create a copy of the page without any of the content or modules it contains.
 
