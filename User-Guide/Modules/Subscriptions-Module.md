@@ -15,3 +15,9 @@ Box style – Changes appearance.
 **Subscription per page** – Displays Subscription per page.
 
 **Sort by** – Sorts subscriptions by options selected on page with a drop down box to change the order.
+
+---
+
+- [Back to Modules](/User-Guide/Modules)
+
+---
