@@ -8,31 +8,10 @@ For more help, [contact support](mailto:support@eonic.co.uk).
 
 ---
 
-## Navigation
-
----
-
-### Search Site Settings
-[Here](Search-Site-Settings)
-
----
-
-### Membership Site Settings
-[Here](Membership-Site-Settings)
-
----
-
-### Cart Site Settings
-[Here](Cart-Site-Settings)
-
----
-
-### Mailing List Site Settings
-[Here](Mailing-List-Site-Settings)
-
----
-
-### Back to Web Settings
-[Here](Web-Settings)
+- [Mailing List Site Settings](/User-Guide/Web-Settings/Site-Settings/Mailing-List-Site-Settings)
+- [Cart Site Settings](/User-Guide/Web-Settings/Site-Settings/Cart-Site-Settings)
+- [Membership Site Settings](/User-Guide/Web-Settings/Site-Settings/Membership-Site-Settings)
+- [Search Site Settings](/User-Guide/Web-Settings/Site-Settings/Search-Site-Settings)
+- [Back to Web Settings](/User-Guide/Web-Settings)
 
 ---
