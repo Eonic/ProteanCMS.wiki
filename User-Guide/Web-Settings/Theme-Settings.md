@@ -8,11 +8,6 @@ This can only be done if your site is configured to allow new themes to be selec
 
 ---
 
-## Navigation
-
----
-
-### Back to Web Settings
-[Here](Web-Settings)
+- [Back to User Guide](/User-Guide)
 
 ---
