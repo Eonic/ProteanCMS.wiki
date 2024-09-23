@@ -1,1 +1,0 @@
-Come and check us out [here](https://www.proteancms.com/)!
