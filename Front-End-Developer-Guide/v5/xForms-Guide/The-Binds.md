@@ -1,72 +1,84 @@
-The bind in a xform connects the controls to the Instance.
+# Understanding `bind` in XForms
 
-The binds sits traditionally directly after the Instance
+In XForms, the `<bind>` element connects the form controls (UI components) to the data instance, allowing you to define the structure and rules for data processing.
 
-A typical bind is shown below:
+## Placement of Binds
 
-```
+The `<bind>` elements are traditionally placed directly after the `<instance>` element. This structure ensures that all binds are linked to their corresponding instance fields and can enforce validation, constraints, and other behaviors on the data.
+
+## Example Bind
+
+``` xml
 <bind id="dPublishDate" nodeset="dPublishDate" required="false()" type="string"/>
 ```
  
-The bind is linked to the control by its id - dPublishDate
+- **id**: `dPublishDate` – This identifies the bind and links it to a control in the form.
+- **nodeset**: `dPublishDate` – This links the bind to the corresponding field in the instance.
 
-The bind is linked to the instance by its nodeset - dPublishDate
+---
 
-The following attributes are allowed on a bind
+## Bind Attributes Explained
 
-**id** - a reference that ties the bind to the form control.
+Each `<bind>` element can contain several attributes, which define how the data is processed and validated. Here's an explanation of the key attributes:
 
-**nodeset** - is an xPath to the value in the instance to be updated.  Nodesets can contain any valid xPath expressions, to reference attributes etc.  This attribute is concatenated from the parent binds.
+### 1. **id**
+   - A unique reference that connects the bind to a form control.
 
-**required** - can contain an xPath expression which will specify if a field is required.
+### 2. **nodeset**
+   - An XPath expression that links the bind to a value in the instance. It can reference a node or attribute in the XML instance.
+   - Supports XPath expressions to dynamically reference parts of the XML structure.
+   - Binds can be nested, allowing the `nodeset` value to be concatenated from parent binds.
 
-**required="true()"** means that content is required to be populated
+### 3. **required**
+   - An XPath expression that determines if the field is mandatory.
+   - **`required="true()"`**: The field is required.
+   - **`required="false()"`**: The field is not required (default if not specified).
+   - **`required="/nodename[@myvalue='yes']"`**: The field is required only if the XPath condition is met (e.g., `nodename/@myvalue` equals `yes`).
 
-**required="false()"** means that content is not required to be populated
+> **Note:** The `required` attribute can evaluate complex XPath expressions that compare multiple fields and return `true` or `false`.
 
-**required="/nodename[@myvalue='yes']"** field is required only if nodename/@myvalue = yes
+### 4. **constraint**
+   - An XPath expression that enforces validation rules on the field.
+   - Example constraints:
+     - **`constraint="nodename/@value = ''"`**: The field is valid only if `nodename/@value` is empty.
+     - **`constraint="nodename/@value > '10'"`**: The field is valid only if `nodename/@value` is greater than 10.
+     - **`constraint="nodename/@value1 = nodename/@value2"`**: The field is valid only if two values are equal.
 
-note: if required is not specified the default is false()
+> **Note:** Remember to account for namespaces in your XPath expressions when working with XML instances.
 
-The value for required is an xPath expression.  Multiple fields can be compared by setting its value to an expression that will return true for success or false for failure.
+### 5. **calculate**
+   - Automatically computes the value of the field based on an XPath expression. It can derive values from other parts of the instance.
+   - Example: `calculate="tblContent/cContentName"` – The field will be populated based on the content of the specified node.
 
-**constraint** - This can enter a constraint against the validity of the form, a constraint must but return a true / false 
+### 6. **type**
+   - Specifies the data type of the field. The most common types include:
+     - `string`
+     - `float` or `number`
+     - `date`
+     - `email`
+     - `xml-replace` (for XML fragments)
+     - `imgVerification` (for image verification scenarios)
+     - `fileUpload`
+     - `format:RegExp` (for validating input using regular expressions)
+     - `reValidateUser` (for confirming a user’s password during sensitive operations)
 
-**constraint="nodename/@value = ''"** bind is only valid when the specificed value is empty.
+> **Example:** `type="string"` defines a field that expects a string value.
 
-**constraint="nodename/@value > '10'"** bind is only valid when nodename/@value is greater than 10
-**constraint="nodename/@value1 = nodename/@value2 '"** bind is only valid when nodename/@value1 is the same as nodename/@value1
+---
 
-Note: be aware of the namespace in the instance.
+## Special Type: `reValidateUser`
 
-**calculate** - This can calculate the value of the node in the instance from other values in the instance.
+The `reValidateUser` type is used when a form requires the user to re-enter their password before performing a sensitive operation, such as deleting content. It validates the password against the currently logged-in user’s credentials.
 
-In this example the xPath will be set to 'tblContent/cContentName'.
+---
 
-**type** - is specified on the bind node as follows:
-
-type=""
-
-The following Types can be verified:
-
-- String
-- Float, number
-- Date
-- Email
-- imgVerification
-- fileUpload
-- format:RegExp
-- reValidateUser (see below)
- 
-reValidateUser checks a password entered in a form against the password of the currently logged in user.  An example use is requiring the user to re-enter their password before a destructive operation.
-
+## Complete Example: Binding in XForms
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <Content type="xform" name="EditContent">
 	<model>
 		<instance>
-****
 		</instance>
 		<submission id="EditContent" action="" method="post" event="return form_check(this)"/>
 		<bind nodeset="tblContent">
@@ -99,8 +111,12 @@ reValidateUser checks a password entered in a form against the password of the c
 </Content>
 ```
 
----
-
-- [Back to xForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
+This section illustrates how binds are used within a typical XForm, covering multiple nodesets and nested bindings.
 
 ---
+
+This guide provides a concise and clear overview of the `<bind>` element in XForms, its attributes, and how to use it effectively in form definitions.
+
+---
+
+- [Back to XForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
