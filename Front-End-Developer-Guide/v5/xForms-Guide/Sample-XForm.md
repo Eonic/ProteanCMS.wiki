@@ -1,4 +1,5 @@
-```<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <Content type="xform" name="EditContent">
 	<model>
 		<instance>
@@ -131,7 +132,8 @@
 			<label>Save News Article</label>
 		</submit>
 	</group>
-</Content>```
+</Content>
+```
 
 ---
 
