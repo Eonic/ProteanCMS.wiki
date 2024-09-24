@@ -1,21 +1,31 @@
-If you are modifying an Content/directory Xform for a specific contenttype to include additional nodes in the XML schema you will need to add those additional empty nodes to the existing XML content in the database.
+# Modifying an XForm for a Specific Content Type
 
-We have a tool to do this in the setup area.
+When modifying a **Content/Directory XForm** for a specific content type, you may need to include additional nodes in the XML schema. To ensure this change is reflected in the existing XML content stored in the database, you must update the existing content by adding the new empty nodes.
 
-Admin > Setup > Maintenance > Upgrade Content
+Fortunately, **ProteanCMS** provides a tool to handle this.
 
-You need to create an XSLT to run against each content item to perform the upgrade. Examples are found here
+### Steps to Upgrade Content
 
-/ewcommon/xsl/upgrades
+1. **Navigate to the Upgrade Tool**  
+   Go to:  
+   `Admin > Setup > Maintenance > Upgrade Content`
 
-These are ones created in the past to upgrade earlier versions of ProteanCMS.
+2. **Create an XSLT File**  
+   You will need to create an **XSLT** file that will run against each content item to perform the upgrade. Examples of past XSLT files used for upgrading earlier versions of ProteanCMS can be found here:  
+   `/ewcommon/xsl/upgrades`
 
-Select the content Type, select the Xslt file
+3. **Select the Content Type and XSLT**  
+   - Select the content type you want to upgrade.
+   - Select the XSLT file you created.
 
-first test using Show Xml which will display the first 50 records before and after the XSLT transform, if you are happy with this do again with the Save Changes option selected.
+4. **Test the XSLT Transformation**  
+   - Use the **Show XML** option first. This will display the **before and after** views of the XML for the first 50 records affected by the XSLT transform.
+   - Review the changes carefully.
+
+5. **Apply the Changes**  
+   If you are satisfied with the transformation, run the process again with the **Save Changes** option selected to apply the changes across all records.
 
 ---
-
-- [Back to xForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
+- [Back to XForms Guide](/Front-End-Developer-Guide/v5/xForms-Guide)
 
 ---
