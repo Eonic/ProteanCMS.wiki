@@ -56,7 +56,6 @@
 				<bind id="cContentHeadline" nodeset="Headline" required="true()" type="string"/>
 				<bind id="dPublishDate" nodeset="PublishDate" required="false()" type="string"/>
 				<bind id="cContentStrapline" nodeset="Strapline" required="false()" type="string"/>
-        <!--bind id="cContentHeadline" nodeset="Images/img[@class='thumbnail']/@alt" required="false()" type="string"/-->
 				<bind id="cContentThumbnail" nodeset="Images/img[@class='thumbnail']" required="false()" type="xml-replace"/>
 			</bind>
 			<bind nodeset="cContentXmlDetail/Content">
