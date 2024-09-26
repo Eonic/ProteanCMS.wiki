@@ -36,9 +36,9 @@ $('#RequestQuote.validate-clientside').formValidation()
 
 Add the class `validate-clientside` to your submission line:
 
-<<<
+```xml
 <submission method="post" action="/" id="RequestQuote" event="return form_check(this);" class="validate-clientside"/>
->>>
+```
 
 ### 5. Set Data Attributes on Input Fields
 
