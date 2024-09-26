@@ -1,36 +1,36 @@
-The CSS for a ProteanCMS website is divided into two areas.
+# CSS in ProteanCMS
 
-The CSS required for the site and the CSS required for the admin system.
+The CSS for a ProteanCMS website is divided into two main areas:
 
-Both are using bootstrap 3 and .less
+1. **CSS for the website**  
+2. **CSS for the admin system**
 
-For more information go to 
+Both areas use Bootstrap 3 and `.less` for styling.
 
-https://lesscss.org/
+For more information, refer to these resources:
 
-https://getbootstrap.com/docs/3.3/
+- [LESS](https://lesscss.org/)
+- [Bootstrap 3 Documentation](https://getbootstrap.com/docs/3.3/)
 
-ProteanCMS and the XSLT have a built in .Less processor.
+## LESS in ProteanCMS
 
-In debug the website runs a .Less file through a server side handler that take the .Less file and outputs the CSS result in real time.
+ProteanCMS and its XSLT have a built-in LESS processor.
 
-In Live the system checks if a cached .css file exists that is not too old and if not then it will process the less and save it as css. This is an XSLT bespoke function.
+- **In debug mode**, the website runs a `.less` file through a server-side handler, which compiles the `.less` into CSS in real-time.
+- **In live mode**, the system checks if a cached `.css` file exists and is still valid. If not, it processes the `.less` file and saves it as CSS. This is handled by a custom XSLT function called `BundleCSS`.
 
-The XSLT function name is BundleCSS.
+## Website CSS Structure
 
-The CSS for the website theme is in
+The CSS for the website theme is organized as follows:
 
-/ewthemes/themefolder/css/bootstrapbase.less
+- `/ewthemes/themefolder/css/bootstrapbase.less`  
+  This file contains references to Bootstrap's core styles and any custom `.less` files required for the theme.
 
-This contains all the references to the Bootstrap files and any bespoke .less required for this theme.
-
-/ewthemes/themefolder/css/variables.less
-
-Is a copy of the bootstrap variables file to allow us to have theme settings for this theme.
+- `/ewthemes/themefolder/css/variables.less`  
+  This is a copy of the Bootstrap variables file, allowing for custom theme settings and adjustments specific to the site’s design.
 
 ---
 
 - [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
 
 ---
-
