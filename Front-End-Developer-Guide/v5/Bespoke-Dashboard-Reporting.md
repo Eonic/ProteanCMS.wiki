@@ -1,34 +1,47 @@
-If the site does not have an admin/adminmenu.xml file create it with the following:
+# Creating `admin/adminmenu.xml` in ProteanCMS
 
-```
+If the site does not have an `admin/adminmenu.xml` file, create it with the following content:
+
+```xml
 <AdminMenu>
-	<MenuItem name="Admin Home" cmd="AdmHome" display="true">
-		  <Module name="Trade Applications For Approval" template="SingleMetric" jsonURL="/ewapi/Cms.Admin/QueryValue?query=TradeApplications" url="/?ewCmd=ListUsers&amp;parid=2902"/>
-        </MenuItem>
+    <MenuItem name="Admin Home" cmd="AdmHome" display="true">
+        <Module name="Trade Applications For Approval" template="SingleMetric" jsonURL="/ewapi/Cms.Admin/QueryValue?query=TradeApplications" url="/?ewCmd=ListUsers&amp;parid=2902"/>
+    </MenuItem>
 </AdminMenu>
 ```
-Where "Trade Applications For Approval" is the name of the box on the dashboard and "TradeApplications" is the name of a protean.cms.config setting that contains the name of a stored procedure. We do not want to pass the name of a stored procedure through for security reasons.
 
-The stored procedure should return a single value.
+### Key Components:
 
-The URL contains a direct shortcut to the relevant page within the CMS.
+- **Dashboard Box Name**:  
+  The string **"Trade Applications For Approval"** is the name of the box that will appear on the dashboard.
 
-The following stored proceedure returns the number of users in a group with an ID of 2902
+- **Configuration Setting**:  
+  The term **"TradeApplications"** refers to a setting in `protean.cms.config` that contains the name of a stored procedure. For security reasons, we do not pass the name of the stored procedure directly.
 
+- **Stored Procedure Functionality**:  
+  The stored procedure should return a single value. Below is an example stored procedure that returns the number of users in a group with an ID of 2902:
 
-```
+```sql
 CREATE PROCEDURE spTradeApplications 
 AS
 BEGIN
-	SET NOCOUNT ON;
-	SELECT count(nDirParentId) from tblDirectoryRelation where nDirParentId = 2902
+    SET NOCOUNT ON;
+    SELECT COUNT(nDirParentId) FROM tblDirectoryRelation WHERE nDirParentId = 2902
 END
 GO
 ```
+
+### URL Shortcut
+
+The URL in the `MenuItem` provides a direct shortcut to the relevant page within the CMS:
+
+- **URL Format**:  
+``` /?ewCmd=ListUsers&amp;parid=2902 ```
+
+This URL points to the user listing page associated with the group ID.
 
 ---
 
 - [Back to ProteanCMS Version 5](/Front-End-Developer-Guide/v5)
 
 ---
-
