@@ -8,9 +8,9 @@ This section defines variables related to the user’s browser or device, focusi
 
 **Description:** This variable captures the `HTTP_USER_AGENT` from the server variables, which provides details about the user's browser and operating system. It is useful for determining compatibility or tailoring the experience based on the user's device.
 
-<<<xml
+```xml
 <xsl:variable name="userAgent" select="/Page/Request/ServerVariables/Item[@name='HTTP_USER_AGENT']"/>
-<<<
+```
 
 ---
 
