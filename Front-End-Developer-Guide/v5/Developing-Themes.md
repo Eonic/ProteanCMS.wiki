@@ -1,24 +1,31 @@
-A theme is a consistent style that is presented throughout a web site.
+# Themes in ProteanCMS
 
-A theme reflects the clients brand and corporate identity, it sets the sites colour pallet and defines the style of the navigation, content boxes, forms, buttons and other consistent elements.
+A **theme** provides a consistent design and style across a website. It reflects the client's brand and corporate identity, defining the color palette, navigation, content boxes, forms, buttons, and other visual elements.
 
-In ProteanCMS a theme can be installed and switched between. Each theme can have a range of settings that can be edited.
+A theme ensures the website looks cohesive and aligns with the brand, while also incorporating responsive design for various device screens.
 
-Bespoke themes are best created by copying and renaming one of our “off the shelf” themes, and then making adjustments directly to the copied files.
+In ProteanCMS, themes are flexible and can be easily installed or switched. Each theme comes with customizable settings that can be edited to fit specific requirements.
 
-A theme also contains the ability for a site to be responsive to different device screens.
+## Creating and Customizing Themes
 
-Themes should be seen as separate from the sites content and any bespoke functionality, Themes should be interchangeable.
+The best approach to creating a bespoke theme is to copy and rename one of the existing "off-the-shelf" themes, then modify the copied files. This ensures a quick start while allowing full customization to match the desired style.
 
-# How to create a new theme
+### Key Points:
+- **Themes are interchangeable**: They should be viewed separately from the site's content and any custom functionality.
+- **Responsive design**: Themes include the ability to adapt to different screen sizes.
 
-The recommended way of creating a new theme is to copy an existing theme.
+## How to Create a New Theme
 
-It is recommended that you install ProteanMasterTheme before following this documentation as it will make it easier to understand. 
+The recommended way to create a new theme is by copying an existing one. We suggest using the **ProteanMasterTheme** as a starting point, as it provides a fully functional foundation.
 
-To change the theme settings you will need to open your web site in Visual Studio. Look at the themes folder called “ewThemes”.
+### Steps:
+1. Install the **ProteanMasterTheme**.
+2. Open your website in Visual Studio.
+3. Navigate to the `ewThemes` folder, which contains all themes.
+4. Copy the **ProteanMasterTheme** folder and rename it to create a new custom theme.
+5. Edit the theme settings and adjust the styles to meet your requirements.
 
-We have a default theme specifically for this purpose that has all of the core functionality in place called “ProteanMasterTheme”.
+By following this process, you can quickly develop a custom theme while leveraging all the core functionality provided by the master theme.
 
 ---
 
