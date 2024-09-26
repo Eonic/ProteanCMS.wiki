@@ -1,29 +1,60 @@
-The ability to create feeds within ProteanCMS is built in.
+# Creating Feeds in ProteanCMS
 
-Various feeds are found in
+ProteanCMS has built-in capabilities to create various feeds, which are essential for content distribution.
 
-`/ewcommon/feeds/`
+## Feed Locations
 
-with corresponding XSLT files found in
+- **Feeds Directory**:  
+  The various feeds can be found in:
+  
+```
+/ewcommon/feeds/
+```
 
-`/ewcommon/xsl/feeds`
+- **XSLT Files**:  
+  The corresponding XSLT files for these feeds are located in:
 
-Those files can be copied locally to overide them
+```
+/ewcommon/xsl/feeds
+```
 
-`/xsl/feeds`
+You can copy these files locally to override the default settings by placing them in:
 
+```
+/xsl/feeds
+```
 
-XSLT filenames are determined by ????? Yogita to complete...
+## XSLT Filenames
 
+The filenames for the XSLT files are determined by specific parameters. Yogita will provide further details on this.
+
+### Example URL Format
+
+For example, the following URL structure can be used to generate feeds:
+
+```
 ?contentType=product&xsl=slifeed
+```
 
+## Feed Output Formats
 
+Content items are returned in the standard XML format used by ProteanCMS. The XSLT file then transforms this XML into the required format for the service consuming the feed, which can be:
 
-The content items are returned for the website in the standard XML that ProteanCMS uses, then the XSLT file converts them into the format required for the service consuming the feed.
+- XML
+- CSV
+- JSON
 
-This can be XML, or CSV or even JSON but the output needs to be coded using the XSLT template.
+The output must be correctly coded using the appropriate XSLT template.
 
-We also have rewrite rules stored in /rewriteMaps.config that give simple paths to these feeds.
+## Rewrite Rules
+
+We also have rewrite rules stored in:
+
+```
+/rewriteMaps.config
+```
+
+These rules provide simple paths to access these feeds easily.
 
 ---
 
