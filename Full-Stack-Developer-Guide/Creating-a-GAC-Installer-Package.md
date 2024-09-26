@@ -1,67 +1,101 @@
-First install the Wix installer addon for visual studio
+# ProteanCMS Installer Guide
 
-https://wixtoolset.org/
+This guide outlines the steps to update and install the latest version of the ProteanCMS using the Wix Installer add-on for Visual Studio. Follow each step carefully to ensure a smooth installation process.
 
+---
 
-Ensure that the development team are happy with the latest committed build, 
-and have tested all new features locally.
+## Step 1: Install the Wix Installer Add-on
 
-Open the ProteanCMS/ProteanCMSInstaller.sln solution in visual studio.
+Before proceeding, ensure that the Wix Installer add-on is installed in Visual Studio:
 
-Make sure you have got the latest PULL from GIT
+[Download Wix Installer Add-on](https://wixtoolset.org/)
 
-Open V5Demo or ProteanCMS project locally and ensure the project builds and everything looks OK.
+---
 
-Back to the ProteanCMSInstaller project you need to update the version numbers to 6.0.X.0 where X is the new version in the following files:
+## Step 2: Verify Latest Build and Test New Features
 
-- Protean.Providers.Messaging.CampaignMonitor / Properties Pages / Assembly Information (this is usually the new version already as does not autoincrement)
+Ensure the development team has committed the latest stable build and tested all new features locally.
 
-- Protean.Tools / Properties Pages / Assembly Information
+1. Open the `ProteanCMS/ProteanCMSInstaller.sln` solution in Visual Studio.
+2. Pull the latest changes from GIT.
+3. Open the V5Demo or ProteanCMS project locally to ensure the project builds and everything functions as expected.
 
-- Protean.Tools.Csharp / Properties Pages / Assembly Information
+---
 
-- ProteanCMS / Properties Pages / Assembly Information
+## Step 3: Update Version Numbers
 
-- ProteanCMS.Installer > Product.wsx
+Update the version numbers to `6.0.X.0` (where `X` is the new version) in the following files:
 
-- ProteanCMS.Intaller.Actions > CustomAction.vb
+- **Protean.Providers.Messaging.CampaignMonitor**:  
+  Go to `Properties Pages` > `Assembly Information`. (This usually contains the new version already as it does not auto-increment.)
+  
+- **Protean.Tools**:  
+  Go to `Properties Pages` > `Assembly Information`.
+  
+- **Protean.Tools.Csharp**:  
+  Go to `Properties Pages` > `Assembly Information`.
+  
+- **ProteanCMS**:  
+  Go to `Properties Pages` > `Assembly Information`.
+  
+- **ProteanCMS.Installer**:  
+  Open `Product.wsx`.
+  
+- **ProteanCMS.Installer.Actions**:  
+  Open `CustomAction.vb`.
 
-There should be 6 files update and please ensure they are all saved.
+There should be six files updated. Ensure all changes are saved.
 
-Swicth from Debug to Release mode.
+---
 
-At Solution right click and go BUILD SOLUTION
+## Step 4: Build the Solution
 
-Check it completes without errors. (Should show 6 succeeded because 6 would need to be recompiled as 6 have changes)
+1. Switch from **Debug** mode to **Release** mode.
+2. Right-click the solution in Visual Studio and select **Build Solution**.
+3. Verify that the build completes without errors. You should see six successful builds, as six files have been changed.
 
-AppStart and ReplaceProvider do not need to change.
+Note: **AppStart** and **ReplaceProvider** do not need to be changed.
 
+---
 
-Now we run the installer locally.
+## Step 5: Run the Installer Locally
 
+Navigate to the installer path:
+
+```
 D:\HostingSpaces\DevOpsGit\GACInstaller\bin\Release
+```
 
-Check the version number is updated.
-In
+Check the version number is updated in:
+
+```
 C:\Windows\Microsoft.NET\assembly\GAC_MSIL\ProteanCMS
+```
 
-Run a local site and check the version number
+Run a local site and verify the version number is correct:
 
+```html
 <meta name="generator" content="ProteanCMS, Version=6.0.22.0, Culture=neutral, PublicKeyToken=0e5e11efc3341916">
+```
 
-Because the installer should override all eariler version numbers in local projects, to debug code you will now need a later version than the installer version.
+---
 
-If all is good we can install on live.
+## Step 6: Debugging and Preparing for Live
 
-OK now to Commit and Push to GIT.
+The installer should override all earlier version numbers in local projects. For debugging, you will need a version later than the installer version.
 
-Upload via FTP to server.
+If everything is functioning as expected, proceed to install on live.
 
-Run on Server
+---
 
-Check the version of newtonsoft in the machine .config is 8.0.0.0
+## Step 7: Commit and Push Changes
 
-Recently needed to copy up ProteanCMS files
+1. Commit and push the updated solution to GIT.
+2. Upload the installer via FTP to the server.
+3. Run the installer on the server.
+4. Check that the version of `Newtonsoft.Json` in the machine’s `.config` file is `8.0.0.0`.
+
+Note: You may need to copy the latest ProteanCMS files to the server if required.
 
 ---
 
