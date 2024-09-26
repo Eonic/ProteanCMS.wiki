@@ -190,3 +190,9 @@
 ```xml
 <xsl:variable name="ewCmd" select="/Page/Request/QueryString/Item[@name='ewCmd']/node()"/>
 ```
+
+---
+
+[Back to Functions.xsl](/Front-End-Developer-Guide/v5/XSLT-Guide/Functions.xsl)
+
+---
