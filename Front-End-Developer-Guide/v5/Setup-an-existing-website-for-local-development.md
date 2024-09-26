@@ -1,26 +1,53 @@
-IIS
+# Setting Up IIS for a ProteanCMS Website
 
-Create your site in IIS at the following location:
+Follow these steps to create and configure your site in IIS:
 
-yourdrive:\HostingSpaces\ClientSites\ClientName-gitrepo-\wwwroot.
+## 1. Create the Site in IIS
 
-Clone the website from GIT, if no Git Repo create a new one and copy the wwwroot down from the live webserver.
+Navigate to the following location on your drive to set up the site:
 
-1_add_web_site.gif
+```yourdrive:\HostingSpaces\ClientSites\ClientName-gitrepo-\wwwroot```
 
-Ensure you have a copy of ProteanCMS in HostingSpaces/ProteanCMS
-First of all we need to run this on the cmd line in admin mode... Only once per machine
+- **Clone the website from GIT**: If there’s no Git repository, create a new one and copy the `wwwroot` folder from the live webserver.
+
+- **Ensure you have ProteanCMS installed**: The CMS should be located in `HostingSpaces/ProteanCMS`.
+
+## 2. Set Up the `ewcommon` Directory
+
+Before proceeding, you’ll need to run the following command **once per machine** (in Command Prompt, in Admin mode):
+
+```
 mklink /d D:\HostingSpaces\ewcommon_v5-1 D:\HostingSpaces\ProteanCMS\wwwroot\ewcommon
+```
 
-Map the ewcommon directory: IIS Manager for your site - View Applications - Add Applications - Alias: ewcommon - Physical path: yourdrive:\HostingSpaces\ewcommon - OK.
+This command creates a symbolic link for the `ewcommon` directory.
 
-if we are in protean6 sites then replace ewcommon for ptn
+### 3. Map `ewcommon` in IIS
 
-Edit your hosts file (C:\Windows\system32\drivers\etc\hosts) in Notepad or similar and add the following on a new line to give you a local name: 127.0.0.1 clientsite.co.uk.
+1. Open **IIS Manager** for your site.
+2. Under **View Applications**, click **Add Application**.
+3. Set the following:
+   - **Alias**: `ewcommon`
+   - **Physical Path**: `yourdrive:\HostingSpaces\ewcommon`
+4. Click **OK**.
 
-Or download and use the Host File Editor software to do this.
+If you are working with ProteanCMS 6, replace `ewcommon` with `ptn`.
 
-Once this is done you should be able to open the website solution in Visual studio (Admin Mode) and debug.
+## 4. Edit the Hosts File
+
+To access your site locally, you need to map a local domain name. Edit the `hosts` file, located at `C:\Windows\system32\drivers\etc\hosts`, using Notepad (in Admin mode) or a similar editor.
+
+Add the following line:
+
+```
+127.0.0.1 clientsite.co.uk
+```
+
+Alternatively, you can use software like **Host File Editor** to manage the hosts file easily.
+
+## 5. Open and Debug in Visual Studio
+
+Once the setup is complete, open the website solution in **Visual Studio** (run it in Admin mode) and you should be able to debug the site.
 
 ---
 
