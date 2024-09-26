@@ -1,43 +1,53 @@
-Compiled transform take all of the XSLT files and takes all of the included files and compiles it in to a DLL that runs fast.
+# Compiled Transform Overview
 
-There are a few gotchas because compiled transform works slightly differently in terms of closing tags.
+The compiled transform process takes all XSLT files, including any referenced or included files, and compiles them into a DLL for improved performance.
+
+## Important Considerations
+
+There are a few nuances to be aware of, as compiled transforms handle certain aspects of HTML differently—especially self-closing tags.
+
+For instance, the following HTML:
 
 `<div></div>`
 
-will compile to 
+will be compiled into:
 
 `<div/>`
 
-which breaks html therefore we need to ensure XSLT allows for this and always inserts a space so
+This can break HTML structure, so we need to ensure that the XSLT compensates by inserting a space inside empty tags. You can resolve this issue by using either of the following in your XSLT:
 
-`<div>&#160;</div>` or `<div><xsl:text> </xsl:text></div>`
+`<div>&#160;</div>`  (Non-breaking space)
 
-will compile to 
+or
+
+`<div><xsl:text> </xsl:text></div>`  (Explicit space)
+
+These will compile correctly as:
 
 `<div> </div>`
 
-which will not break the html.
+and prevent any issues with malformed HTML.
 
-Always test locally before going live when having made any XSLT changes. Any changes to /ewcommon or /ptn should be tested in compiled mode prior to deployment.
+## Testing Best Practices
 
-Whilst testing view source and look for "/>" you can ignore `<img/>` and `<br/>` tags but others will highlight issues.
+Always thoroughly test your XSLT changes locally before deploying them. Any changes to `/ewcommon` or `/ptn` directories should be tested in compiled mode prior to going live.
 
-To recompile follow these steps:
+When testing, view the source code and search for `/>`. You can safely ignore tags like `<img/>` and `<br/>`, but other self-closing tags may indicate a problem that needs fixing.
 
-1. go to protean.web.config and find compiledTransform, change it to off.
+## Recompiling Steps
 
-1. go to web.config and touch the file to restart the app.
+To recompile XSLTs, follow these steps:
 
-1. go to the /xsltc folder and delete all of the contents.
+1. In `protean.web.config`, locate the `compiledTransform` setting and set it to **off**.
+2. Touch the `web.config` file to restart the app.
+3. Navigate to the `/xsltc` folder and delete all its contents.
+4. Go back to `protean.web.config` and set the `compiledTransform` setting to **on**.
+5. Touch the `web.config` file again to restart the app.
+6. Optionally, run a rebundle for good measure.
 
-1. go to protean.web.config and find compiledTransform, change it to on.
+## Recompiling Locally
 
-1. go to web.config and touch the file to restart the app.
-
-1. do a rebundle for good measure.
-
-
-To recompile locally whilst testing you can use /?recompile=true however this will revert to the original XSLT when the app pool is reset so do not use this on live.
+When testing locally, you can force a recompile by appending `/?recompile=true` to your URL. However, be aware that this will revert back to the original XSLT when the app pool is reset, so avoid using this method on live environments.
 
 ---
 
