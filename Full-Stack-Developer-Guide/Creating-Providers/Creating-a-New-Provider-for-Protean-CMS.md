@@ -43,7 +43,7 @@ Firstly you're going to want to add a <section> to the '<sectiongroup name="prot
 <section name="NOD" type="System.Configuration.NameValueFileSectionHandler, System, Version=1.0.5000.0, Culture-neutral, PublicKeyToken=publicKey" restartOnExternalChanges="false"/>
 ```
 
-Next, underneath the 'protean' tag your going to want to add the name of your provider as a tag and then add the typ[e of provider that you're using. In my example here I'm going to use NOD and a Membership provider as an example:
+Next, underneath the 'protean' tag your going to want to add the name of your provider as a tag and then add the type of provider that you're using. In my example here I'm going to use NOD and a Membership provider as an example:
 ```xml
 <protean>
      <NOD configSource="protean.NOD.config" />
