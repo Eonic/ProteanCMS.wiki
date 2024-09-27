@@ -12,13 +12,13 @@ There are a few key nuances when working with compiled transforms, particularly 
 
 HTML like this:
 
-```html 
+``` html 
 <div></div>  
 ```
 
 can be compiled into this:
 
-```html   
+``` html   
 <div/>  
 ```
 
@@ -27,18 +27,18 @@ This can break the structure of your HTML. To prevent this, ensure that your XSL
 ### Solutions
 
 1. **Non-Breaking Space**  
-```html  
+``` html  
 <div>&#160;</div>  
 ```
 
 2. **Explicit Space**  
-```html  
+``` html  
 <div><xsl:text> </xsl:text></div>  
 ```
 
 Both of these will compile as:
 
-```html  
+``` html  
 <div> </div>  
 ```
 
