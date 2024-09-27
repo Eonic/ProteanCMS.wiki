@@ -1,49 +1,82 @@
-First Clone ProteanCMS to D:/HostingSpaces/ProteanCMS
-and 
-ProteanCMS-AddOns to D:/HostingSpaces/ProteanCMS-AddOns
+# Setting Up ProteanCMS
 
-Open ProteanCMS.Sln in Visual Studio.
+Follow these steps to clone and set up the ProteanCMS environment in Visual Studio.
 
-In the package manager console run...
+---
 
-`Update-Package -reinstall`
+### Step 1: Clone the Repositories
+First, clone the required repositories to your local machine:
 
-This will get all the lastest 3td Party Packages.
+- Clone **ProteanCMS** to `D:/HostingSpaces/ProteanCMS`
+- Clone **ProteanCMS-AddOns** to `D:/HostingSpaces/ProteanCMS-AddOns`
 
+---
 
+### Step 2: Open the Solution in Visual Studio
+- Open `ProteanCMS.sln` in Visual Studio.
 
-Now you can create the solution
+---
 
-In Visual Studio create a blank solution file and save in 
+### Step 3: Reinstall Packages
+In the **Package Manager Console**, run the following command to get the latest 3rd-party packages:
 
-D:\HostingSpaces\YourClients\clientname
-
-Add website to to Solution
-
-Add Existing Project: 
-
-- D:\HostingSpaces\ProteanCMS\Assemblies\Protean.Tools
-
-- D:\HostingSpaces\ProteanCMS\Assemblies\Protean.Tools.Csharp
-
-- D:\HostingSpaces\ProteanCMS\Assemblies\ProteanCMS
- 
-Add any Providers found in e.g.
-
-- D:\HostingSpaces\ProteanCMS Addons\Providers\Messaging\CampaignMonitor
-
-Add References to the website
-
-Project Dependencies (wwwroot dependent on ewCommon) (ewcommon depends on Tools/CMS) (CMS on Tools)
-
-Build
-
-Commit the solution and the files.
-
-If you want to reinstall the packages to the same versions as were previously installed then you can use the -reinstall argument with Update-Package command.
+<<<powershell
 Update-Package -reinstall
-You can also restrict this down to one project.
+<<<
+
+---
+
+### Step 4: Create the Solution
+In Visual Studio, create a new blank solution:
+
+- Save the solution in: `D:/HostingSpaces/YourClients/clientname`.
+
+---
+
+### Step 5: Add Existing Projects to the Solution
+Add the following existing projects to the solution:
+
+- **Website Project:** Add your website.
+- **Protean Tools:**  
+  - `D:/HostingSpaces/ProteanCMS/Assemblies/Protean.Tools`
+  - `D:/HostingSpaces/ProteanCMS/Assemblies/Protean.Tools.Csharp`
+  - `D:/HostingSpaces/ProteanCMS/Assemblies/ProteanCMS`
+- **Add-ons/Providers (if applicable):**  
+  - For example: `D:/HostingSpaces/ProteanCMS-AddOns/Providers/Messaging/CampaignMonitor`.
+
+---
+
+### Step 6: Add References and Set Project Dependencies
+- Add references to the website.
+- Set up project dependencies:  
+  - **wwwroot** depends on **ewCommon**.  
+  - **ewCommon** depends on **Tools/CMS**.  
+  - **CMS** depends on **Tools**.
+
+---
+
+### Step 7: Build the Solution
+- Build the solution to ensure everything compiles correctly.
+
+---
+
+### Step 8: Commit the Solution and Files
+- Once the solution builds successfully, commit the solution and the relevant files.
+
+---
+
+### Step 9: Reinstall Packages (Optional)
+If you want to reinstall the packages to the previously installed versions, use the `-reinstall` argument with the `Update-Package` command:
+
+```powershell
+Update-Package -reinstall
+```
+
+To restrict this to a single project, use:
+
+```powershell
 Update-Package -reinstall -Project YourProjectName
+```
 
 ---
 
