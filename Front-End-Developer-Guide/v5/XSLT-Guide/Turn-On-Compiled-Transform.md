@@ -1,38 +1,64 @@
 # Compiled Transform Overview
 
-The compiled transform process takes all XSLT files, including any referenced or included files, and compiles them into a DLL for improved performance.
+The compiled transform process takes all XSLT files, including referenced or included files, and compiles them into a DLL for improved performance. This method significantly enhances the efficiency of XSLT transformations but requires careful handling to avoid HTML structural issues.
+
+---
 
 ## Important Considerations
 
-There are a few nuances to be aware of, as compiled transforms handle certain aspects of HTML differently—especially self-closing tags.
+There are a few key nuances when working with compiled transforms, particularly regarding how they handle self-closing HTML tags.
 
-For instance, the following HTML:
+### Example
 
-`<div></div>`
+HTML like this:
 
-will be compiled into:
+```html 
+<div></div>  
+```
 
-`<div/>`
+can be compiled into this:
 
-This can break HTML structure, so we need to ensure that the XSLT compensates by inserting a space inside empty tags. You can resolve this issue by using either of the following in your XSLT:
+```html   
+<div/>  
+```
 
-`<div>&#160;</div>`  (Non-breaking space)
+This can break the structure of your HTML. To prevent this, ensure that your XSLT compensates for empty tags by inserting a space. You can resolve this by using one of the following methods:
 
-or
+### Solutions
 
-`<div><xsl:text> </xsl:text></div>`  (Explicit space)
+1. **Non-Breaking Space**  
+```html  
+<div>&#160;</div>  
+```
 
-These will compile correctly as:
+2. **Explicit Space**  
+```html  
+<div><xsl:text> </xsl:text></div>  
+```
 
-`<div> </div>`
+Both of these will compile as:
 
-and prevent any issues with malformed HTML.
+```html  
+<div> </div>  
+```
+
+and will prevent issues with malformed HTML.
+
+---
 
 ## Testing Best Practices
 
-Always thoroughly test your XSLT changes locally before deploying them. Any changes to `/ewcommon` or `/ptn` directories should be tested in compiled mode prior to going live.
+Before deploying any XSLT changes, ensure thorough local testing. This is especially important for changes made in the `/ewcommon` or `/ptn` directories. Test these in **compiled mode** before going live.
 
-When testing, view the source code and search for `/>`. You can safely ignore tags like `<img/>` and `<br/>`, but other self-closing tags may indicate a problem that needs fixing.
+### What to Check
+
+1. **View Source Code:**  
+   Look for occurrences of `/>` in your HTML output.
+
+2. **Safe Tags:**  
+   Tags like `<img/>` and `<br/>` are fine as self-closing tags. However, other self-closing tags may indicate a problem and need fixing.
+
+---
 
 ## Recompiling Steps
 
@@ -44,6 +70,8 @@ To recompile XSLTs, follow these steps:
 4. Go back to `protean.web.config` and set the `compiledTransform` setting to **on**.
 5. Touch the `web.config` file again to restart the app.
 6. Optionally, run a rebundle for good measure.
+
+---
 
 ## Recompiling Locally
 
