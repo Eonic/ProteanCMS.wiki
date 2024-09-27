@@ -14,7 +14,7 @@ Open the file that you've just created so we can start making changes.
 
 Here there will already be some XML code that I will talk through here.
 
-Firstly, you have the following code which will go through the XML Schema that you're targeting and re-write it all exactly as is with some extra handling for <img> and <br> tags.
+Firstly, you have the following code which will go through the XML Schema that you're targeting and re-write it all exactly as is with some extra handling for `<img>` and `<br>` tags.
 ``` XML
  <xsl:template match="/instance">
    <instance>
