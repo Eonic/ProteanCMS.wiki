@@ -4,17 +4,6 @@ ProteanCMS supports a variety of **messaging providers** to help manage email ca
 
 ---
 
-## Table of Contents
-- [Campaign Monitor](#campaign-monitor)
-- [iContact](#icontact)
-- [MailChimp](#mailchimp)
-- [Pure360](#pure360)
-- [Sendy](#sendy)
-- [SpotlerMailPlus](#spotlermailplus)
-- [Comparison Table](#comparison-table)
-
----
-
 ## Campaign Monitor
 [Campaign Monitor Website](https://www.campaignmonitor.com/)
 
