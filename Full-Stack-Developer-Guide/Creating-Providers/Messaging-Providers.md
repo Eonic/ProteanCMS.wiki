@@ -18,6 +18,20 @@ Campaign Monitor is known for its user-friendly email marketing platform. It off
 
 ---
 
+## SpotlerMailPlus
+[SpotlerMailPlus Website](https://spotler.co.uk/)
+
+SpotlerMailPlus is designed for B2B marketing automation and email campaigns. It’s tailored for businesses looking for a high level of engagement and lead nurturing.
+
+### **Key Features**:
+- **Lead Scoring**: Prioritize leads based on their interactions with your campaigns.
+- **Automation**: Create detailed workflows to automate complex customer journeys.
+- **Personalization**: Tailor email content for different audience segments.
+- **Landing Pages**: Create landing pages to support your email campaigns.
+- **Advanced Analytics**: Track performance metrics and ROI.
+
+---
+
 ## iContact
 [iContact Website](https://www.icontact.com/)
 
@@ -44,19 +58,7 @@ MailChimp is one of the most widely used email marketing platforms. It provides 
 - **Integrations**: Easily integrates with e-commerce platforms.
 - **Analytics and Reporting**: Get insights into audience engagement and campaign effectiveness.
 
----
-
-## Pure360
-[Pure360 Website](https://www.pure360.com/)
-
-Pure360 is a UK-based email marketing and automation provider that focuses on helping businesses drive better engagement and conversion rates.
-
-### **Key Features**:
-- **Email Personalization**: Personalize emails based on customer behavior.
-- **Automation Workflows**: Automate customer journeys with triggered messages.
-- **A/B Testing**: Experiment with different subject lines and content.
-- **Detailed Analytics**: Track campaign performance and customer engagement.
-- **Cross-Channel Messaging**: Reach audiences through email, SMS, and more.
+> This is currently a work in progress
 
 ---
 
@@ -72,21 +74,11 @@ Sendy is a self-hosted email newsletter application that sends emails via Amazon
 - **Campaign Reports**: Detailed reporting on email opens, clicks, and unsubscribes.
 - **Autoresponders**: Automate follow-up sequences.
 
----
-
-## SpotlerMailPlus
-[SpotlerMailPlus Website](https://spotler.co.uk/)
-
-SpotlerMailPlus is designed for B2B marketing automation and email campaigns. It’s tailored for businesses looking for a high level of engagement and lead nurturing.
-
-### **Key Features**:
-- **Lead Scoring**: Prioritize leads based on their interactions with your campaigns.
-- **Automation**: Create detailed workflows to automate complex customer journeys.
-- **Personalization**: Tailor email content for different audience segments.
-- **Landing Pages**: Create landing pages to support your email campaigns.
-- **Advanced Analytics**: Track performance metrics and ROI.
+> This is currently a work in progress
 
 ---
+
+
 
 ## Comparison Table
 
