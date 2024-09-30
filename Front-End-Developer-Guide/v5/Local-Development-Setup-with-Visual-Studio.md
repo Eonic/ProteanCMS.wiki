@@ -20,9 +20,9 @@ First, clone the required repositories to your local machine:
 ### Step 3: Reinstall Packages
 In the **Package Manager Console**, run the following command to get the latest 3rd-party packages:
 
-<<<powershell
+```powershell
 Update-Package -reinstall
-<<<
+```
 
 ---
 
