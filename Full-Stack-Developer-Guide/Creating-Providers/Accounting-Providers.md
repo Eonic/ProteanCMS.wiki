@@ -4,13 +4,6 @@ ProteanCMS supports integration with two leading accounting systems, **Vend** an
 
 ---
 
-## Table of Contents
-- [Vend](#vend)
-- [Xero](#xero)
-- [Comparison Table](#comparison-table)
-
----
-
 ## Vend
 [Vend Website](https://www.vendhq.com/)
 
