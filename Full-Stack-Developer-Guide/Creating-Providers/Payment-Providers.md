@@ -101,16 +101,13 @@ Stripe is one of the most developer-friendly payment gateways, offering powerful
 
 | Provider        | Payment Types            | Multi-Currency Support | Best For                        | Recurring Payments | Fraud Protection      |
 |-----------------|--------------------------|------------------------|---------------------------------|--------------------|-----------------------|
-| **Datacash**    | Credit, Debit, Alternative| Yes                    | Large Enterprises               | Yes                | Advanced              |
-| **EPDQ**        | Credit, Debit             | Yes                    | SMEs, Recurring Payments        | Yes                | Yes                   |
 | **GoCardless**  | Direct Debit              | Yes                    | Subscription Businesses         | Yes                | Standard              |
 | **JudoPay**     | Credit, Debit (Mobile)    | Yes                    | Mobile-first Experiences        | No                 | Real-time             |
 | **LloydsConnect**| Credit, Corporate Cards  | Yes                    | Large Corporates, B2B Payments  | Yes                | High-level            |
 | **Pay360**      | Multi-channel             | Yes                    | SMBs, Multi-channel Payments    | Yes                | Comprehensive         |
 | **PayPal**      | Credit, Debit, PayPal     | Yes                    | Global Audience, User-friendly  | Yes                | High-level            |
 | **Stripe**      | Credit, Debit, Apple Pay  | Yes                    | Custom E-commerce Experiences   | Yes                | Built-in              |
-| **SuperCover**  | Insurance Payments        | No                     | Insurance Sector                | Yes                | High-level            |
-| **WorldPay**    | Credit, Debit, POS        | Yes                    | Global Enterprises              | Yes                | Advanced              |
+
 
 ---
 
