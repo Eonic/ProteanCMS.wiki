@@ -86,8 +86,7 @@ Sendy is a self-hosted email newsletter application that sends emails via Amazon
 |---------------------|-----------------------------------------|------------|-------------|----------------|-------------|------------------------------------|
 | **Campaign Monitor** | Drag-and-drop builder, personalization  | Yes        | Yes         | Medium          | Advanced     | Mid to large businesses            |
 | **iContact**         | Custom templates, list segmentation     | Yes        | Yes         | Medium          | Detailed     | Small to mid-sized businesses      |
-| **MailChimp**        | Easy campaign creation, integrations    | Yes        | Yes         | Medium          | Comprehensive | All business sizes                 |
-| **Pure360**          | Cross-channel messaging, automation     | Yes        | Yes         | Medium to high  | Advanced     | UK-based businesses                |
+| **MailChimp**        | Easy campaign creation, integrations    | Yes        | Yes         | Medium          | Comprehensive | All business sizes |
 | **Sendy**            | Low-cost email sending via Amazon SES   | Yes        | No          | Very high       | Basic        | Cost-conscious businesses          |
 | **SpotlerMailPlus**  | Lead scoring, personalization           | Yes        | Yes         | Medium to high  | Advanced     | B2B lead nurturing                 |
 
