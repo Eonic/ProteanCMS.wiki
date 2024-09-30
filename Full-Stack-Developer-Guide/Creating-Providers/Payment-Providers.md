@@ -4,37 +4,6 @@ ProteanCMS supports a wide range of payment providers, giving you the flexibilit
 
 ---
 
-## Datacash
-[Datacash Website](https://www.openpaymentsystem.com/faqs/banking/what-is-datacash/index.html)
-
-Datacash offers robust payment solutions for various industries, enabling secure online transactions with anti-fraud measures. It integrates smoothly with ProteanCMS to support a wide range of payment methods, including credit cards, debit cards, and alternative payment methods.
-
-### **Key Features**:
-- Supports multiple payment types (credit cards, debit cards)
-- Advanced fraud protection services
-- Global payment gateway supporting multiple currencies
-- Full PCI DSS compliance
-
-> **Note:** Datacash is ideal for enterprises dealing with large-scale, high-volume transactions.
-
----
-
-## EPDQ
-[EPDQ Website](https://www.barclaycard.co.uk/business/help/accepting-payments/what-is-epdq)
-
-EPDQ, provided by Barclaycard, allows secure online payments for merchants of all sizes. It offers flexible solutions for handling multiple currencies, recurring payments, and more.
-
-### **Key Features**:
-- Multi-currency support
-- Flexible payment options, including recurring payments
-- Real-time payment processing
-- Strong anti-fraud measures
-- Comprehensive reporting and analytics
-
-> **Tip:** EPDQ is a great choice for businesses that require a reliable and secure payment system for both one-off and subscription-based payments.
-
----
-
 ## GoCardless
 [GoCardless Website](https://gocardless.com/)
 
@@ -125,37 +94,6 @@ Stripe is one of the most developer-friendly payment gateways, offering powerful
 - Built-in fraud detection tools
 
 > **Tip:** Stripe’s flexibility makes it ideal for developers building custom e-commerce experiences.
-
----
-
-## SuperCover
-[SuperCover Website](https://www.supercoverinsurance.com)
-
-SuperCover offers secure payment processing solutions for companies in the insurance industry, with particular focus on policies and claims-related transactions.
-
-### **Key Features**:
-- Tailored for insurance payments
-- Secure, encrypted transactions
-- Built-in support for policy-based payments
-- Integration with claims management systems
-
-> **Note:** SuperCover is designed specifically for businesses in the insurance sector, offering industry-specific payment features.
-
----
-
-## WorldPay
-[WorldPay Website](https://www.worldpay.com)
-
-WorldPay is a comprehensive global payment processor that supports businesses of all sizes. It offers solutions for online payments, point of sale, and mobile payments.
-
-### **Key Features**:
-- Global payment gateway supporting over 120 currencies
-- Point-of-sale and mobile payment options
-- Recurring payments and subscription support
-- PCI-compliant payment processing
-- Advanced analytics and fraud detection tools
-
-> **Tip:** WorldPay’s extensive international reach makes it a great choice for businesses with a global customer base.
 
 ---
 
