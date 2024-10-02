@@ -48,29 +48,26 @@ i.e.
     Public Shared QRCoderVersion As String = "1.6.0.0"
     Public Shared YourNewVersion As String = "0.0.0.0"
 ```
-being sure to get the dll version.
+Make sure to get the dll correct version.
 
-Scroll down to updateassemblyRef section and add a new line
+5. Scroll down to `UpdateassemblyRef` section and add a new line
 ```VB
    UpdateAssemblyRef(oAssembliesSect, "Yourclasspath, Version=" & YourDLLVersionVersion & ", Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a")
 ```
-use powershell with this script to get the publickeytoken for your DLL
+
+6. Use powershell with this script to get the `publickeytoken` for your DLL
 ```powershell
 ([system.reflection.assembly]::loadfile("D:\HostingSpaces\ProteanCMS\packages\yourdll\lib\net462\your.dll")).FullName
 ```
-You then add a corresponding line for 
-
-UpdateDependantAssembly
+7. You then add a corresponding public key token to the `UpdateDependantAssembly`
 
 ```VB
   UpdateDependantAssembly(oSectXml, "Yourclasspath", "yourpublickeytoken ", YourNewVersion)
 ```
 
-
-
 ---
 
-## Step 3: Update Version Numbers
+## Step 4: Update Version Numbers
 
 Update the version numbers to `6.0.X.0` (where `X` is the new version) in the following files:
 
@@ -93,7 +90,7 @@ There should be six files updated. Ensure all changes are saved.
 
 ---
 
-## Step 4: Build the Solution
+## Step 5: Build the Solution
 
 1. Switch from **Debug** mode to **Release** mode.
 2. Right-click the solution in Visual Studio and select **Build Solution**.
@@ -103,7 +100,7 @@ Note: **AppStart** and **ReplaceProvider** do not need to be changed.
 
 ---
 
-## Step 5: Run the Installer Locally
+## Step 6: Run the Installer Locally
 
 Navigate to the installer path:
 
@@ -125,7 +122,7 @@ Run a local site and verify the version number is correct:
 
 ---
 
-## Step 6: Debugging and Preparing for Live
+## Step 7: Debugging and Preparing for Live
 
 The installer should override all earlier version numbers in local projects. For debugging, you will need a version later than the installer version.
 
@@ -133,7 +130,7 @@ If everything is functioning as expected, proceed to install on live.
 
 ---
 
-## Step 7: Commit and Push Changes
+## Step 8: Commit and Push Changes
 
 1. Commit and push the updated solution to GIT.
 2. Upload the installer via FTP to the server.
