@@ -22,6 +22,54 @@ Ensure the development team has committed the latest stable build and tested all
 
 ---
 
+## Step 3: Add any new DLL's to the GAC installer
+
+From time to time we add DLL's to Protean often using NuGet, these also need to be added to the GAC installer so they are available in the GAC for every site.
+
+1. Go to https://guidgenerator.com/ and get a new unique GUID
+2. Go to ProteanCMS.Installer and open ProductWSX file and see where all the components are added.
+
+```xml
+<Component Id='com_YOURFILENAME' Guid='NEWGUID' Permanent='no' SharedDllRefCount='no' Transitive='no'>
+	<File Id='_YOURFILENAME' DiskId='1' Hidden='no' ReadOnly='no' System='no' Vital='yes' Compressed='yes' Name='your.dll' Source='..\packages\yourpackage\lib\net46\your.dll' Assembly='.net' KeyPath='yes' />
+</Component>
+```
+
+3. Go to `<ComponentGroup Id='FileSystemGroup'>` and add a new link
+```xml
+            <ComponentRef Id='com_YOURFILENAME' />
+```
+4. Check the versions of dlls, if any of the DLL versions have been changed from those in the GAC then an extra step is required. In ProteanCMS.Installer.Actions / customAction.vb we have code that update dependant assemblies.
+If it is a new DLL then you need to create a variable with the current version number.
+i.e.
+```VB
+    Public Shared AngleSharpVersion As String = "1.1.2.0"
+    Public Shared PreMailerVersion As String = "2.6.0.0"
+    Public Shared QRCoderVersion As String = "1.6.0.0"
+    Public Shared YourNewVersion As String = "0.0.0.0"
+```
+being sure to get the dll version.
+
+Scroll down to updateassemblyRef section and add a new line
+```VB
+   UpdateAssemblyRef(oAssembliesSect, "Yourclasspath, Version=" & YourDLLVersionVersion & ", Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a")
+```
+use powershell with this script to get the publickeytoken for your DLL
+```powershell
+([system.reflection.assembly]::loadfile("D:\HostingSpaces\ProteanCMS\packages\yourdll\lib\net462\your.dll")).FullName
+```
+You then add a corresponding line for 
+
+UpdateDependantAssembly
+
+```VB
+  UpdateDependantAssembly(oSectXml, "Yourclasspath", "yourpublickeytoken ", YourNewVersion)
+```
+
+
+
+---
+
 ## Step 3: Update Version Numbers
 
 Update the version numbers to `6.0.X.0` (where `X` is the new version) in the following files:
