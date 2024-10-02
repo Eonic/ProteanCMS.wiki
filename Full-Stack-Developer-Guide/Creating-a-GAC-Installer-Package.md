@@ -79,10 +79,7 @@ Update the version numbers to `6.0.X.0` (where `X` is the new version) in the fo
   
 - **Protean.Tools**:  
   Go to `Properties Pages` > `Assembly Information`.
-  
-- **Protean.Tools.Csharp**:  
-  Go to `Properties Pages` > `Assembly Information`.
-  
+   
 - **ProteanCMS**:  
   Go to `Properties Pages` > `Assembly Information`.
   
