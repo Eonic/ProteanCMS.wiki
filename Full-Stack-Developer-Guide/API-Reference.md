@@ -2,7 +2,7 @@ This documentation is aimed to assist in the development of design and develop A
 
 ## Skills Required
 
-C# / VB.Net / Jquery /  Visual Studio / MSSQL (basic install & DB transfer etc.)
+C# / Jquery /  Visual Studio / MSSQL (basic install & DB transfer etc.)
 
 ## Expectations
 
