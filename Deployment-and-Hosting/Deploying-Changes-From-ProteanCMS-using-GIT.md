@@ -33,7 +33,26 @@
 
 2. In DevOps, create a new pull request to **master** and ensure it gets approved before merging.
 
-## Steps to Deploy on Web06
+## Steps to Deploy on Webserver first time
+
+ mkdir <repo>
+cd <repo>
+git init
+git remote add -f origin https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS
+
+git config core.sparseCheckout true
+
+echo "V6_wwwroot/ptn/" >> .git/info/sparse-checkout
+echo "wwwroot/ewcommon/" >> .git/info/sparse-checkout
+echo "GACInstaller/bin/Release/" >> .git/info/sparse-checkout
+
+git pull origin master
+
+
+git fetch --all
+git reset --hard origin/master
+git pull origin master
+
 
 1. Navigate to **Web06**.
 
