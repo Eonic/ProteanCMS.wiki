@@ -22,7 +22,7 @@ echo "Assemblies\Copy To ClearScript in GAC" >> .git/info/sparse-checkout
 
 git pull origin master
 
-mklink /d F:\HostingSpaces\ptn F:\HostingSpaces\ProteanCMS\V6_wwwroot\ptn
+mklink /d D:\HostingSpaces\ptn D:\HostingSpaces\ProteanCMS\V6_wwwroot\ptn
 
 mklink /d F:\HostingSpaces\ewcommon_v5-1 F:\HostingSpaces\ProteanCMS\wwwroot\ewcommon
 
