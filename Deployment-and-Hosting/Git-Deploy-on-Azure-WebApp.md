@@ -22,11 +22,8 @@ cd production
 git init
 
 git config core.sparseCheckout true
-
 echo "V6_wwwroot/ptn/" >> .git/info/sparse-checkout 
-
 echo "V6_wwwroot/bin/" >> .git/info/sparse-checkout 
-
 echo "wwwroot/ewcommon/" >> .git/info/sparse-checkout 
 
 
