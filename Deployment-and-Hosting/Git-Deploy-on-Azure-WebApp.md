@@ -11,13 +11,30 @@ Get a PAT from your Azure Repo.
 
 run the following script
 
+
+
 cd mounts/proteancms
+
 mkdir production
+
 cd production
+
 git init
+
+git config core.sparseCheckout true
+
+echo "V6_wwwroot/ptn/" >> .git/info/sparse-checkout 
+
+echo "V6_wwwroot/bin/" >> .git/info/sparse-checkout 
+
+echo "wwwroot/ewcommon/" >> .git/info/sparse-checkout 
+
 
 $MyPat = 'yourpat'
 $headerValue = "Authorization: Basic " + [Convert]::ToBase64String([System.Text.Encoding]::UTF8.GetBytes(":" + $MyPat))
 $env:GIT_AUTH_HEADER = $headerValue
 
+git --config-env=http.extraheader=GIT_AUTH_HEADER init git remote add -f origin [https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS](https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS)
 
+
+git --config-env=http.extraheader=GIT_AUTH_HEADER pull origin master
