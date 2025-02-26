@@ -4,7 +4,10 @@ Before installing ProteanCMS, you will need to check that... `TO DO`
 
 ## Requirements on the Server Side
 
-- Item 1
+- Turn Windows Features on or off
+
+![image.png](/.attachments/image-8f6498b6-d806-40af-9950-03cc494d2bda.png)
+
 - Item 2
 - Item 3
 - Item 4
