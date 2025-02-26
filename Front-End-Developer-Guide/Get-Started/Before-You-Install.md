@@ -8,7 +8,7 @@ Before installing ProteanCMS, you will need to check that... `TO DO`
 
 ![image.png](/.attachments/image-8f6498b6-d806-40af-9950-03cc494d2bda.png)
 
-- Item 2
+- Install IIS URL rewrite Addon  [Download Here](https://www.iis.net/downloads/microsoft/url-rewrite)
 - Item 3
 - Item 4
 
