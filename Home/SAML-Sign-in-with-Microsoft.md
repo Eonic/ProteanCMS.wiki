@@ -16,9 +16,12 @@
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 In the **SAML-based Sign-on** section:
-**Identifier (Entity ID)** : `https://yourapp.com/saml/metadata` (your SP entity ID)
-**Reply URL (ACS URL)** : `https://yourapp.com/saml/acs` (where SAML response is posted)
-**Sign-on URL** (optional) : `https://yourapp.com/login` (used for IdP-initiated login)
+**Identifier (Entity ID)** : `ProteanCMS` (your SP entity ID)
+
+**Reply URL (ACS URL)** : `https://demo2019.intotheblue.co.uk/?ewCmd=admin` (where SAML response is posted)
+
+**Sign-on URL** (optional) : `https://demo2019.intotheblue.co.uk/?ewCmd=admin` (used for IdP-initiated login)
+
 **Relay State** (optional), **Logout URL** (optional)
 
 **3. Download Microsoft IdP Info**[](https://eonicsource.visualstudio.com/IntoTheBlue/_wiki/wikis/Docs/567/SAML-Sign-in-with-Microsoft?anchor=**3.-download-microsoft-idp-info**)
