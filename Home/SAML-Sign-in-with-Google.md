@@ -12,14 +12,14 @@
     
 *   **SSO URL** (e.g., `https://accounts.google.com/o/saml2/idp`)
     
-*   **Entity ID**
+*   **Entity ID** ex- ProteanCMS
     
 *   **Certificate** (download this as it will be used by the SP)
     
 **Configure your SP (Service Provider)**
 In the **Service Provider Details** window, enter:
 1.  **ACS URL**—The service provider's Assertion Consumer Service URL receives the SAML response. It must start with **https://**. ([https://demo2019.intotheblue.co.uk/?ewcmd=admin](https://demo2019.intotheblue.co.uk/?ewcmd=admin) )
-2.  **Entity ID**—The globally unique name.
+2.  **Entity ID**—The globally unique name.  ex- **ProteanCMS**
 3.  **Start URL**—(Optional) This sets the **RelayState** parameter in a SAML Request, which can be a URL to redirect to after authentication.
 (Optional) Set **Name ID** format and **Name ID** value for your custom SAML app. The default **Name ID** is the primary email.
 Update your app’s `config` or equivalent with:
