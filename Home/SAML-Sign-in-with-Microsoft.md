@@ -16,6 +16,7 @@
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 In the **SAML-based Sign-on** section:
+
 **Identifier (Entity ID)** : `ProteanCMS` (your SP entity ID)
 
 **Reply URL (ACS URL)** : `https://demo2019.intotheblue.co.uk/?ewCmd=admin` (where SAML response is posted)
