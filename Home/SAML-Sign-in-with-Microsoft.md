@@ -12,8 +12,7 @@
 4.  After creating, go to the app → **Single sign-on → SAML**
     
 
-**2. Configure Basic SAML Settings**[](https://eonicsource.visualstudio.com/IntoTheBlue/_wiki/wikis/Docs/567/SAML-Sign-in-with-Microsoft?anchor=**2.-configure-basic-saml-settings**)
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**2. Configure Basic SAML Settings**
 
 In the **SAML-based Sign-on** section:
 
