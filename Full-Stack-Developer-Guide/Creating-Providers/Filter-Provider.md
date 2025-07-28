@@ -11,6 +11,8 @@
 | || | | Max Age |(Content/Restrictions/@maxAge)[1]  |
 | Location|IntotheBlue	| Product	 | |  |  |
 | Weight|IntotheBlue	| Product	 | spGetAllOccasions| weight |  (Content/Restrictions/@minWeight)[1]|
+| Rating|IntotheBlue	| Product	 |  rating|  (Content/@ratingAvg)[1][1]|
+
 
 
 ---
