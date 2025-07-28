@@ -3,6 +3,7 @@
 |--|--|--|--|--|--|
 |Page  |Protean  | Product	 |spGetPagesByParentPageId  |  |  |
 | Price |  Protean|  SKU|  spGetPriceRange	  | Price |(Content/Prices/Price[@type="sale"])[1]|
+| PriceBand |  Protean|  SKU|  spGetPriceRange	  | Price |(Content/Prices/Price[@type="sale"])[1]|
 | GroupSize  |IntotheBlue  | Product	 | spGetGroupSizeRange |  GroupSize|  (Content/Restrictions/@maxGroupSize)[1]|
 | Offer |Protean  | Product	 | spGetOffersForFilter	 |  |  |
 | Occasion|IntotheBlue	| Product	 | spGetAllOccasions|  |  |
