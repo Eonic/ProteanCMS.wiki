@@ -1,5 +1,7 @@
 We recommend setting up a Filestore on Azure Storage and monunting it to the webapp. this allows you to have multiple deployment slots or app sharing the same files.
 
+[Authenticate with your Git repos - Azure Repos | Microsoft Learn](https://learn.microsoft.com/en-us/azure/devops/repos/git/auth-overview?view=azure-devops&tabs=Windows)
+
 Create a folder for ProteanCMS and mount it so you have 
 
 /mounts/ProteanCMS
@@ -8,11 +10,13 @@ You need to use azure portal to open a powershell window to the web app then in 
 go to Debug Console > Powershell
 
 Get a PAT from your Azure Repo.
-
+``
 run the following script
 
 
 
+
+```
 cd mounts/proteancms
 
 mkdir production
@@ -35,3 +39,4 @@ git --config-env=http.extraheader=GIT_AUTH_HEADER init git remote add -f originÂ
 
 
 git --config-env=http.extraheader=GIT_AUTH_HEADER pull origin master
+```
