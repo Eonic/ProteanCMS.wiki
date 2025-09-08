@@ -66,8 +66,24 @@ Make sure to get the dll correct version.
 ```
 
 ---
+## Step 4: Update NuGet Packages
 
-## Step 4: Update Version Numbers
+Using both the Modules Project in addons and the wwwrootV6 Product open the Nuget tool for the solution.
+
+Use consolidate to ensure all referenced DLL's for various projects are using the latest and the same dll versions.
+
+Use the upgrade to ensure all packages are using the latest version.
+
+Change the file reference to the new path in product.wsx
+
+Change the dll version in customactions.vb
+
+
+---
+
+
+
+## Step 5: Update Version Numbers
 
 Update the version numbers to `6.0.X.0` (where `X` is the new version) in the following files:
 
@@ -90,7 +106,7 @@ There should be six files updated. Ensure all changes are saved.
 
 ---
 
-## Step 5: Build the Solution
+## Step 6: Build the Solution
 
 1. Switch from **Debug** mode to **Release** mode.
 2. Right-click the solution in Visual Studio and select **Build Solution**.
@@ -100,7 +116,7 @@ Note: **AppStart** and **ReplaceProvider** do not need to be changed.
 
 ---
 
-## Step 6: Run the Installer Locally
+## Step 7: Run the Installer Locally
 
 Navigate to the installer path:
 
@@ -122,15 +138,17 @@ Run a local site and verify the version number is correct:
 
 ---
 
-## Step 7: Debugging and Preparing for Live
+## Step 8: Debugging and Preparing for Live
 
 The installer should override all earlier version numbers in local projects. For debugging, you will need a version later than the installer version.
+
+Some NuGet Packages may will install an earlier version number than in the package name, you will need to go back and downgrade these accordingly after checking the latest version in the GAC.
 
 If everything is functioning as expected, proceed to install on live.
 
 ---
 
-## Step 8: Commit and Push Changes
+## Step 9: Commit and Push Changes
 
 1. Commit and push the updated solution to GIT.
 2. Upload the installer via FTP to the server.
