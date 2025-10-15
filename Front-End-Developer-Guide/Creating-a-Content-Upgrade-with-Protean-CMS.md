@@ -6,6 +6,8 @@ You have the most recent version of ProteanCMS locally and project that you're p
 
 Navigate to C:\HostingSpaces\ewcommon_v5-1\xsl\Upgrades, in this file directory are example files for you to duplicate and use. 
 
+Or /ptn/
+
 In my examples going forward I'm going to be referencing and using the TraningCourse.xsl.
 
 Navigate to Visual Studio now and go to site/modules/[xsl type e.g. trainingcourse]/ and copy the example file here. If this directory doesn't already exist you can create it.
