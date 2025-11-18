@@ -31,12 +31,13 @@ echo "V6_wwwroot/bin/" >> .git/info/sparse-checkout
 echo "wwwroot/ewcommon/" >> .git/info/sparse-checkout 
 
 
-$MyPat = 'yourpat'
+$MyPat = '#########'
+
+# Build Authorization header
 $headerValue = "Authorization: Basic " + [Convert]::ToBase64String([System.Text.Encoding]::UTF8.GetBytes(":" + $MyPat))
-$env:GIT_AUTH_HEADER = $headerValue
 
-git --config-env=http.extraheader=GIT_AUTH_HEADER init git remote add -f origin [https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS](https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS)
-
-
-git --config-env=http.extraheader=GIT_AUTH_HEADER pull origin master
+# Configure Git to use this header
+git config --global http.extraheader "$headerValue"
+git remote add -f origin https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS
+git pull origin master
 ```
