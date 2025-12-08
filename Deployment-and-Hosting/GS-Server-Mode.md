@@ -189,11 +189,5 @@ PerformanceCounter gcTimePercent = new PerformanceCounter( ".NET CLR Memory", "%
 
 ---
 
-## Complementary Optimizations
 
-### Combined with IDisposable Pattern
-
-Server GC works best when combined with proper resource disposal:
-
-// Proper disposal reduces GC pressure protected override void Dispose(bool disposing) { if (!disposedValue) { if (disposing) { // Dispose managed resources if (moPageXml != null) moPageXml = null; if (moContentDetail != null) moContentDetail = null; if (moTransform != null) { moTransform.Close(); moTransform = null; } // Server GC can collect these faster with parallel threads } disposedValue = true; } base.Dispose(disposing); }
 
