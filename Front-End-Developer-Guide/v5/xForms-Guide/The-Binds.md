@@ -64,6 +64,8 @@ Each `<bind>` element can contain several attributes, which define how the data 
 
 > **Example:** `type="string"` defines a field that expects a string value.
 
+type="format:^[A-Fa-f0-9]{8}-([A-Fa-f0-9]{4}-){3}[A-Fa-f0-9]{12}$" should test for a GUID
+
 ---
 
 ## Special Type: `reValidateUser`
