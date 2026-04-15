@@ -1,7 +1,15 @@
 We recommend setting up a Filestore on Azure Storage and mounting it to the webapp. this allows you to have multiple deployment slots or app sharing the same files.
 
 Create a Storage Account
-Create a Container call it ProteanCMS
+Create a FileShare call it ProteanCMS
+
+in the webapp go to
+
+Settings > Configuration > Path Mappings
+
+Scroll down to add storage mount
+
+pick the account and fileshare and call it proteancms
 
 
 [Authenticate with your Git repos - Azure Repos | Microsoft Learn](https://learn.microsoft.com/en-us/azure/devops/repos/git/auth-overview?view=azure-devops&tabs=Windows)
@@ -21,6 +29,7 @@ run the following script
 
 
 ```
+cd..
 cd mounts/proteancms
 
 mkdir production
