@@ -39,18 +39,20 @@ cd production
 git init
 
 git config core.sparseCheckout true
-echo "V6_wwwroot/ptn/" >> .git/info/sparse-checkout 
-echo "V6_wwwroot/bin/" >> .git/info/sparse-checkout 
-echo "wwwroot/ewcommon/" >> .git/info/sparse-checkout 
+@"
+V6_wwwroot/ptn/
+V6_wwwroot/bin/
+wwwroot/ewcommon/
+"@ | Out-File .git/info/sparse-checkout -Encoding ascii
 
 
-$MyPat = '#########'
+$Pat = '#########'
 
-# Build Authorization header
-$headerValue = "Authorization: Basic " + [Convert]::ToBase64String([System.Text.Encoding]::UTF8.GetBytes(":" + $MyPat))
+$RepoUrl = "https://:$Pat@eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS"
 
-# Configure Git to use this header
-git config --global http.extraheader "$headerValue"
-git remote add -f origin https://eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS
-git pull origin master
+git remote add origin https://:$Pat@eonicsource.visualstudio.com/ProteanCMS/_git/ProteanCMS
+
+git -c credential.helper= fetch origin
+
+git checkout -B "General Development" "refs/remotes/origin/General Development"
 ```
