@@ -25,9 +25,6 @@ Get a PAT from your Azure Repo.
 ``
 run the following script
 
-
-
-
 ```
 cd..
 cd mounts/proteancms
