@@ -24,7 +24,7 @@ git pull origin master
 
 mklink /d D:\HostingSpaces\ptn D:\HostingSpaces\ProteanCMS\V6_wwwroot\ptn
 
-mklink /d F:\HostingSpaces\ewcommon_v5-1 F:\HostingSpaces\ProteanCMS\wwwroot\ewcommon
+mklink /d D:\HostingSpaces\ewcommon_v5-1 D:\HostingSpaces\ProteanCMS\wwwroot\ewcommon
 
 Install GACInstaller/bin/Release.....
 
