@@ -240,6 +240,13 @@ mklink /d D:\HostingSpaces\ptn D:\HostingSpaces\ProteanCMS\V6_wwwroot\ptn
 mklink /d C:\HostingSpaces\ptn C:\HostingSpaces\ProteanCMS\V6_wwwroot\ptn
 
 
+In house we are using an addons for licenced libraries like font awesome pro and we also need
+
+mklink /d F:\HostingSpaces\ptn-addons F:\HostingSpaces\ProteanCMS_Addons\ptn-addons
+
+replace the drive letter your hosting spaces is at.
+
+
 ---
 
 - [Back to ProteanCMS for Beginners](ProteanCMS-for-Beginners)
